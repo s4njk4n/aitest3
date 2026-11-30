@@ -1,10 +1,10 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/build-status.v1.json",
-  "last_build_at": "2026-11-30T08:04:43Z",
+  "last_build_at": "2026-11-30T21:20:15Z",
   "steps": {
     "epoch_rewards": {
       "ok": true,
-      "result": "Processed epochs 122380..122385; chain is at epoch 122460",
+      "result": "Processed epochs 122386..122391; chain is at epoch 122480",
       "notes": []
     },
     "validators": {
@@ -21,16 +21,18 @@
     },
     "yield": {
       "ok": true,
-      "result": "Updated (1463.6498 XDC/day per typical node over 8.44 days)",
+      "result": "Updated (1460.9315 XDC/day per typical node over 8.62 days)",
       "notes": []
     },
     "clients": {
       "ok": true,
-      "result": "Updated (mainnet: 488 nodes reporting, 0 upcoming upgrade(s))",
+      "result": "Updated (mainnet: None nodes reporting, 0 upcoming upgrade(s))",
       "notes": [
         "Network config at v2.7.1 unavailable: HTTP Error 404: Not Found",
         "mainnet stats https://stats1.xinfin.network: HTTP Error 404: Not Found",
-        "mainnet stats https://stats.xinfin.network: <urlopen error timed out>"
+        "mainnet stats https://stats.xinfin.network: <urlopen error timed out>",
+        "mainnet stats wss://stats1.xinfin.network/primus: Handshake status 502 Bad Gateway -+-+- {'date': 'Mon, 30 Nov",
+        "mainnet stats wss://xinfin.network/primus: Handshake status 404 Not Found -+-+- {'date': 'Mon, 30 Nov 2"
       ]
     },
     "ecosystem": {
@@ -45,7 +47,7 @@
     },
     "events": {
       "ok": true,
-      "result": "2 new event(s), 0 owner feed(s) updated",
+      "result": "4 new event(s), 1 owner feed(s) updated, 1 feed file(s) written",
       "notes": []
     },
     "catalog": {
