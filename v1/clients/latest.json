@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
   "version": "1",
-  "generated_at": "2026-11-29T17:48:05Z",
+  "generated_at": "2026-11-30T00:13:17Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -19,7 +19,7 @@
       "network": "mainnet",
       "chain_id": 50,
       "stats_source": "wss://stats1.xinfin.network/primus",
-      "nodes_reporting": 486,
+      "nodes_reporting": 485,
       "versions": [
         {
           "version": "v3.0.0-testnet-2",
@@ -35,11 +35,11 @@
         },
         {
           "version": "v2.7.1-stable",
-          "nodes": 93
+          "nodes": 92
         },
         {
           "version": "v2.7.0-stable",
-          "nodes": 257
+          "nodes": 256
         },
         {
           "version": "v2.7.0-devnet",
@@ -47,7 +47,7 @@
         },
         {
           "version": "v2.6.8-stable",
-          "nodes": 118
+          "nodes": 119
         },
         {
           "version": "v2.4.2-stable",
@@ -85,10 +85,10 @@
         "by_candidate": {},
         "on_latest_release_pct": null
       },
-      "on_latest_release_pct": 20.6,
+      "on_latest_release_pct": 20.4,
       "upgrades": {
-        "head_block": 109866405,
-        "avg_block_time_seconds": 2.233,
+        "head_block": 109876705,
+        "avg_block_time_seconds": 2.436,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
@@ -97,7 +97,7 @@
       "network": "apothem",
       "chain_id": 51,
       "stats_source": "https://api.apothem.network",
-      "nodes_reporting": 195,
+      "nodes_reporting": 193,
       "versions": [
         {
           "version": "v3.0.0-testnet-2-8bea8665",
@@ -105,7 +105,7 @@
         },
         {
           "version": "v3.0.0-testnet-2",
-          "nodes": 176
+          "nodes": 174
         },
         {
           "version": "v3.0.0-devnet",
@@ -156,6 +156,7 @@
         "by_candidate": {
           "0x05a18817360bab4a2fab4958ab43beea66985828": "v3.0.0-testnet-2",
           "0x0be8d7a199ccdc04b1a1c4f7d723307b25d20eeb": "v3.0.0-testnet-2",
+          "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155": "v3.0.0-testnet-2",
           "0x0dc32713f06f5dc52e152f0fbdfe01b490ff1642": "v3.0.0-testnet-2",
           "0x0e6e9e836dec1793280a898be8022f15a1a3d71d": "v3.0.0-testnet-2",
           "0x0eb4d381d8c54ec7f1fe975a772174c2fcf082fc": "v3.0.0-testnet-2",
@@ -223,7 +224,6 @@
           "0xcd13ed39d35ffdcf3c6d982cfd75883517f392fb": "v3.0.0-testnet-2",
           "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be": "v3.0.0-testnet-2",
           "0xd4bf8f15de3218f401530403a865843596eab2c8": "v3.0.0-testnet-2",
-          "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68": "v3.0.0-testnet-2",
           "0xd9285aaba32a2b38541de12126d969bd8da90ded": "v3.0.0-testnet-2",
           "0xdb01e60923b16eb6c228cce65ae216dde8855bdb": "v3.0.0-testnet-2",
           "0xdfdea182ed9da5353ecf0304bcb6730464674a78": "v3.0.0-testnet-2",
@@ -250,14 +250,14 @@
       },
       "on_latest_release_pct": 96.9,
       "upgrades": {
-        "head_block": 86011630,
-        "avg_block_time_seconds": 2.03,
+        "head_block": 86022940,
+        "avg_block_time_seconds": 2.021,
         "upcoming": [
           {
             "fork": "PragueBlock",
             "block": 87633000,
-            "blocks_to_go": 1621370,
-            "eta": "2027-01-06T20:04:23.100000Z",
+            "blocks_to_go": 1610060,
+            "eta": "2027-01-06T16:05:26.260000Z",
             "in_latest_release": false,
             "note": "Only in development code (master), not yet in a release"
           }

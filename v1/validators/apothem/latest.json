@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/validators.v1.json",
   "version": "1",
-  "generated_at": "2026-11-29T17:47:29Z",
+  "generated_at": "2026-11-30T00:12:42Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -14,12 +14,12 @@
     "STANDBY": "A candidate with stake that is not in the current masternode set.",
     "SLASHED": "Penalised at the current epoch switch (listed in the block header's penalties)."
   },
-  "governance_note": "The governance object on each candidate comes from the XDC governance dApp API (https://master.apothem.network/api): the last block the node signed, as seen by that site's crawler, the data centre registered there. not_signing_recently means a MASTERNODE has not signed for more than 1800 blocks (about an hour); it is left out when that site's data looks out of date. The governance site numbers epochs by block number, which differs from the XDPoS 2.0 epoch numbers (by consensus round) used everywhere in this feed.",
+  "governance_note": "The governance object on each candidate comes from the XDC governance dApp API (unavailable this run): the last block the node signed, as seen by that site's crawler, the data centre registered there. not_signing_recently means a MASTERNODE has not signed for more than 1800 blocks (about an hour); it is left out when that site's data looks out of date. The governance site numbers epochs by block number, which differs from the XDPoS 2.0 epoch numbers (by consensus round) used everywhere in this feed.",
   "history_note": "history_7d / history_30d on each candidate count epochs recorded by this feed in the last 7 / 30 UTC days ending on the most recent recorded day: epochs it was an eligible masternode and epochs it was slashed. They fill up as the feed runs, or after a backfill.",
   "summary": {
-    "block_number": 86011604,
-    "epoch": 96271,
-    "epoch_switch_block": 86010996,
+    "block_number": 86022914,
+    "epoch": 96284,
+    "epoch_switch_block": 86022656,
     "candidates": 140,
     "by_status": {
       "MASTERNODE": {
@@ -28,20 +28,20 @@
         "stake_xdc": 1080300000.0
       },
       "STANDBY": {
-        "count": 17,
-        "stake_wei": "170000000000000000000000000",
-        "stake_xdc": 170000000.0
+        "count": 16,
+        "stake_wei": "160000000000000000000000000",
+        "stake_xdc": 160000000.0
       },
       "SLASHED": {
-        "count": 15,
-        "stake_wei": "150125000000000000000000000",
-        "stake_xdc": 150125000.0
+        "count": 16,
+        "stake_wei": "160125000000000000000000000",
+        "stake_xdc": 160125000.0
       }
     },
     "total_stake_wei": "1400425000000000000000000000",
     "total_stake_xdc": 1400425000.0,
     "unique_owners": 107,
-    "masternode_owners": 83,
+    "masternode_owners": 84,
     "owners_with_several_masternodes": 1,
     "parameters": {
       "min_candidate_stake_wei": "10000000000000000000000000",
@@ -52,12 +52,12 @@
       "min_candidate_stake_xdc": 10000000.0,
       "min_voter_stake_xdc": 25000.0
     },
-    "governance_api": "https://master.apothem.network/api",
-    "masternodes_not_signing_recently": 0,
-    "status_differs_from_governance": 123,
+    "governance_api": null,
+    "masternodes_not_signing_recently": null,
+    "status_differs_from_governance": null,
     "owner_concentration": {
-      "one_third": 12,
-      "one_half": 30,
+      "one_third": 13,
+      "one_half": 31,
       "note": "Fewest owner addresses that together hold more than 1/3 (or 1/2) of masternode seats. One organisation may use several owner addresses, so real concentration can be higher."
     }
   },
@@ -65,12 +65,19 @@
     {
       "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
       "nodes": 31,
-      "masternodes": 26,
+      "masternodes": 25,
       "stake_wei": "310050000000000000000000000",
       "stake_xdc": 310050000.0
     },
     {
       "owner": "0x00666a678fda83688259b7cb7b1389b82e90252e",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
       "nodes": 1,
       "masternodes": 1,
       "stake_wei": "10000000000000000000000000",
@@ -229,13 +236,6 @@
       "masternodes": 1,
       "stake_wei": "10000000000000000000000000",
       "stake_xdc": 10000000.0
-    },
-    {
-      "owner": "0x5be8ba97652df4cf103920741a81e8649b1d2898",
-      "nodes": 1,
-      "masternodes": 1,
-      "stake_wei": "10000000000000000000000000",
-      "stake_xdc": 10000000.0
     }
   ],
   "candidates": [
@@ -247,14 +247,7 @@
       "stake_xdc": 10050000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 50000.0,
-      "other_voters": 1,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 1
     },
     {
       "candidate": "0xeae878c4ee2bfe1f9b3583f30fb2e48c85de3969",
@@ -264,14 +257,7 @@
       "stake_xdc": 10050000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 50000.0,
-      "other_voters": 2,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 2
     },
     {
       "candidate": "0x1a56b4eb82410bf6c9af800b2834a351c5166ccd",
@@ -281,14 +267,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x1e870937601fc462513e1b8708b21ceb08f8ec47",
@@ -298,14 +277,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x1f65c24cd6d8a7125544fa81cc97fd9ba54f69bd",
@@ -315,14 +287,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x1f9143c47f4e8c602a66206a41eae49518f5eb20",
@@ -332,14 +297,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x610279c76cbf6ac02e3410a3b1a588ad14c43724",
@@ -349,14 +307,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x68a20b568d8058d1498f5308719d1a139c4c7f5a",
@@ -366,14 +317,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x830d6f8a258e31448438d3ae6895e993a1f534a1",
@@ -383,14 +327,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xdf4fdb608608f11b69d7b19ceaf5e065b3274763",
@@ -400,14 +337,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10025000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x05a18817360bab4a2fab4958ab43beea66985828",
@@ -417,14 +347,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x0a39d350e55344a01814212fa941823734609b69",
@@ -434,14 +357,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x0be8d7a199ccdc04b1a1c4f7d723307b25d20eeb",
@@ -451,14 +367,17 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
+    },
+    {
+      "candidate": "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155",
+      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0
     },
     {
       "candidate": "0x0dc32713f06f5dc52e152f0fbdfe01b490ff1642",
@@ -468,14 +387,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x0e6e9e836dec1793280a898be8022f15a1a3d71d",
@@ -485,14 +397,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x0eb4d381d8c54ec7f1fe975a772174c2fcf082fc",
@@ -502,14 +407,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x0f6b35250007ca9356be94e9d7dbc4df1f5e424a",
@@ -519,14 +417,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x11c3637d2848ebdc190d56d8b81348c21446e866",
@@ -536,14 +427,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x1ddf83310f7bc9ebc9ec13ff07fa72a5d0c6b70d",
@@ -553,14 +437,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x1eb06f579b5dc0cb1b29917ef3f2ba0e3a7b1e1c",
@@ -570,14 +447,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x219ad4fc274b5c82bca6600f32ebd6063feb6837",
@@ -587,14 +457,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x230ff79374ea54ae32752b1223e575322a1e1b7f",
@@ -604,14 +467,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x23a0926a0146db813d4921384a06d4ce98d2169a",
@@ -621,14 +477,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x28f0c3fe9c3dc810b0b7ee39dc3f4a0af6cb65e7",
@@ -638,14 +487,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x29ab85cbba0cf5f8de262e962261b260d47d5422",
@@ -655,14 +497,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x29ac90052996b94d4a17b015d5eeafea21fe6928",
@@ -672,14 +507,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x2d0fa4912bd4c65b392075be9a6bf29c43d8c3ee",
@@ -689,14 +517,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x2d4448421330d9052ca6d2606e1c4139f1a39ccf",
@@ -706,14 +527,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x30d0b4177dbce851e31a3aff87512a49ef6425ae",
@@ -723,14 +537,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x3176fd7a840920d3b2869a46fed4231e4e4d4103",
@@ -740,14 +547,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x32fb028453207699d7c15bb66377bcf9b29fb0fc",
@@ -757,14 +557,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x33fb554db5a905e3faa77c2e88c55cd497a30998",
@@ -774,14 +567,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x34f48c6407d9778ba848c0ae01f36d63a58fa791",
@@ -791,14 +577,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x36625699d2976d3935fe2e0112935f6bd73cb46a",
@@ -808,14 +587,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x3899bc4aaff3958bef29c63966aed3efa01988b7",
@@ -825,14 +597,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x3efa4d1d78391cc0929f7d7e01e9eeaaac8f4862",
@@ -842,14 +607,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x40964fcdd7cd130d6938976b06885d1a914480b4",
@@ -859,14 +617,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x45afe257f28f70333d91b2978d7d4d0013d04c48",
@@ -876,14 +627,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x489229f15b429632a23dd66909855edf579ae6d8",
@@ -893,14 +637,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x4b9355b79e390c28184c8c80d0fc8b6d78278f2d",
@@ -910,14 +647,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x4f987ba2a6b04f7a489e676e4cb0bfa31b68b558",
@@ -927,14 +657,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x5394f863fd950734f3cca2c24b3d891cf88382c0",
@@ -944,14 +667,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x56496d265f0780c662eda1d6fd04cfba6c6c1079",
@@ -961,14 +677,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x59ebbff1abd4c9307b745b23bdd73e4fbffd64e9",
@@ -978,14 +687,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x5ae9b7c0534cd2885f78e71a6909526abf6d9f94",
@@ -995,14 +697,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x5b2a8c945cf13c2496cf176e5d303ca4ba636e1c",
@@ -1012,14 +707,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x6d7eb76e527c847642aba7ea1c7ac856e2d527cb",
@@ -1029,14 +717,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x6fc272ab476844576e8a088d19d9820366e56bc6",
@@ -1046,14 +727,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x702e6d6c93a3829883f97bd0ffdeafaa33903ded",
@@ -1063,14 +737,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x70e0038d2ec66c5737f2561efcb60c10588cc7af",
@@ -1080,14 +747,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x725b73ae791ca1eb1b0dd24e586d1b5db04c56db",
@@ -1097,14 +757,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x7a8ef0452bbf25aa10441968cdf80071fcfb688b",
@@ -1114,14 +767,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x7afb39880a3fb1c943b6eddc6899bee12ce026d8",
@@ -1131,14 +777,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x7d4953d9a2b055467dac460726842f30d6598c0e",
@@ -1148,14 +787,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x7d9779581e47bd617586bee50a93bf7d46127246",
@@ -1165,14 +797,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x81ac7b84abc4ee6e8e021963b113ee8cd2a7732d",
@@ -1182,14 +807,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x85e7614e5da94087e82fd5ce4430ec487fa25330",
@@ -1199,14 +817,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x8767e56fe79aff44d1edcfd7dbaed1b1499c7b3d",
@@ -1216,14 +827,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x882f9385d81dd8ec17bd5fbf0852559ce8fb8853",
@@ -1233,14 +837,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x8d9532faf1690dd03b4822b6953052fe597231a6",
@@ -1250,14 +847,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x8edd51c004fbb2935ddd751aa6c11046e49233eb",
@@ -1267,14 +857,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x934f3a61a09581ba493d770472f714fe98499385",
@@ -1284,14 +867,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x93eea33bc34371ad5fe0e5741199bf8e038ad19b",
@@ -1301,14 +877,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x93f8fe066ab281efa3559b7f6c8ad992e90373c7",
@@ -1318,14 +887,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x94a1e02cc29a10059bfa6315e28bcab0ec588c48",
@@ -1335,14 +897,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x9594884daf2acde67e89095702459b06dd60c302",
@@ -1352,14 +907,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x977b24d5ff77a4dddb93a2c0f96c96547b3dde0f",
@@ -1369,14 +917,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x98aef2ef032a0d09e1d62bff15d353d4e7faa810",
@@ -1386,14 +927,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x9a1dbc86c0fb006926781eaf3fb655005323e832",
@@ -1403,14 +937,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x9c01822aea01eb3a2c07c3c15db1c7e5a0f16a15",
@@ -1420,14 +947,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0x9c5b33fc32cf8126be3436c3a59db6067b4a577f",
@@ -1437,14 +957,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xa4833ca46e31a289828cb0c909a3d3ea5fca671e",
@@ -1454,14 +967,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xa6cb2af7e61662f8628aa057166848d6dc304aac",
@@ -1471,14 +977,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xaeab361123d43cfb341e1ed4ff9da2cda1919bcf",
@@ -1488,14 +987,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb132e5c97eb400cb12eeaf6c3e34653ac0f5a2bf",
@@ -1505,14 +997,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb1d6b18ca16dc2b683c8dba295c7288bb54a9ee2",
@@ -1522,14 +1007,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb3f385f184b546a10c95785e2a6a1fac33b06396",
@@ -1539,14 +1017,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb4cbbf49169181a0abad3b010f4d66a7e1f8027a",
@@ -1556,14 +1027,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb52012a854a190b4a53b5e5122144ffad4b8a926",
@@ -1573,14 +1037,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb56b3c1366978824b32ed2587deaee4d7c1d61a8",
@@ -1590,14 +1047,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xb7ae526e99f58e2d2e9e007557a900de12ca0731",
@@ -1607,14 +1057,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xbdb17fe37b052c333b66732f1c846112b2ba3594",
@@ -1624,14 +1067,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xcd13ed39d35ffdcf3c6d982cfd75883517f392fb",
@@ -1641,14 +1077,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be",
@@ -1658,14 +1087,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xd4bf8f15de3218f401530403a865843596eab2c8",
@@ -1675,31 +1097,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
-    },
-    {
-      "candidate": "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68",
-      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
-      "status": "MASTERNODE",
-      "stake_wei": "10000000000000000000000000",
-      "stake_xdc": 10000000.0,
-      "owner_stake_xdc": 10000000.0,
-      "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xd9285aaba32a2b38541de12126d969bd8da90ded",
@@ -1709,14 +1107,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xdb01e60923b16eb6c228cce65ae216dde8855bdb",
@@ -1726,14 +1117,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xdfdea182ed9da5353ecf0304bcb6730464674a78",
@@ -1743,14 +1127,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe1eab5deb83423cd5eda06f6001539a4a6fce698",
@@ -1760,14 +1137,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe33b0306b5fe85e2ba6faa8746442c9f6016edd0",
@@ -1777,14 +1147,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe5b8ba19c612de2a71dc2c9b02714d9266e37182",
@@ -1794,14 +1157,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe71bf07a2f502bd7dd8a92a10e13b441ee72b908",
@@ -1811,14 +1167,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe8501f428d7ecc974506ffc436fcceec926ede93",
@@ -1828,14 +1177,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xe899ec7529fee507fa8584a5c9bb55a51b202ed5",
@@ -1845,14 +1187,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xebaaecc0d4c9cb79cf0ece78b1da00e668b190f6",
@@ -1862,14 +1197,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xec3e3edaa7f52077fda7b02f1395f90c3a07558b",
@@ -1879,14 +1207,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xecb2c07451c654722647da09884bc95aa436fede",
@@ -1896,14 +1217,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xed09594d602bb2c747f26df803942f7c523c73e5",
@@ -1913,14 +1227,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011590,
-        "blocks_since_last_signed": 14
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xed29b1b855862c631ee00059a099cf7f6c2e54b0",
@@ -1930,14 +1237,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xeed53a10e7a7d87f080324d17517818e21ebdadd",
@@ -1947,14 +1247,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xeed9287ee1ba6912a4fe62aafb5d747262ed3644",
@@ -1964,14 +1257,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xf035b13a41d60aa21236fecd9ffae7ec489d30a0",
@@ -1981,14 +1267,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xf31268d8fa1b23c6c6569148858659242e56c40d",
@@ -1998,14 +1277,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xf3d1a287a2dfa59db0726bcf184ff619fef8a275",
@@ -2015,14 +1287,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xf51e524da1f4aaa5a43c6f959c8ad36309353823",
@@ -2032,14 +1297,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xf75c1b2d102c4033624396f35e9bfd2b3897999b",
@@ -2049,14 +1307,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
+      "other_voters": 0
     },
     {
       "candidate": "0xfffee9d20a8b70145711433f5d53fc35ad753c42",
@@ -2066,30 +1317,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      },
-      "not_signing_recently": false
-    },
-    {
-      "candidate": "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155",
-      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
-      "status": "STANDBY",
-      "stake_wei": "10000000000000000000000000",
-      "stake_xdc": 10000000.0,
-      "owner_stake_xdc": 10000000.0,
-      "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x1551a4cf018dfd5f29946826bbd82879ef1c7c91",
@@ -2099,13 +1327,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x1a1b58d133effb6ba1631da7297d8cd58f65fa73",
@@ -2115,13 +1337,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x3586c36b24e75f2cb76a683a5f6d8d68842c0480",
@@ -2131,13 +1347,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x46a0fb84b8ad8e7b743308a2d11df7fb3d2aaf45",
@@ -2147,13 +1357,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x47963d7b79447ebca9d340bd40e5ebbd472f133a",
@@ -2163,13 +1367,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x4a7c23a8cedfa42a828d4887378c921ffeaf739a",
@@ -2179,13 +1377,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x5b71b764059e39f5b93ad07ced36476cc95966f4",
@@ -2195,13 +1387,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x5df57b8cca482d69d5274e38231dcec7da2781d0",
@@ -2211,13 +1397,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x80cdd2ec1439869a1f5e9e8ccb281fb05f25a215",
@@ -2227,13 +1407,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x90c87c9ff588e9268a1c7c79a5986886e98c2f04",
@@ -2243,13 +1417,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x954776d6de5d492644f927335924b2e899b18379",
@@ -2259,13 +1427,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x9b0e0dcef19291482c355f53e6548ac4f161b2e0",
@@ -2275,13 +1437,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xb84bf95eaf3f18f4893a1f3057f38fb0544ac2aa",
@@ -2291,13 +1447,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xb9427630e12056f377c03c735f17169bd06f5756",
@@ -2307,13 +1457,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xd99fca36b3a2b0a0ef42ec9ee48bbe0ef41880f5",
@@ -2323,13 +1467,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xff2bdd428f765cc5592eec019cb7ffff886e41c0",
@@ -2339,13 +1477,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x536483bf8fb819f7768de179aadab33ea3fd6159",
@@ -2355,13 +1487,7 @@
       "stake_xdc": 10100000.0,
       "owner_stake_xdc": 10100000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 84332985,
-        "blocks_since_last_signed": 1678619
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x790a0894385bdf9c52b18823f5a3aed130c1d7ba",
@@ -2371,13 +1497,7 @@
       "stake_xdc": 10025000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 25000.0,
-      "other_voters": 1,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 1
     },
     {
       "candidate": "0x0cfe1a1533737d303ebdddaeccb658003b21c49c",
@@ -2387,13 +1507,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x11e75cff00b1e9e9a7c8b3d069e908713ed3e049",
@@ -2403,13 +1517,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x20ae82dc469de249c6814af6c71f5617621fe92d",
@@ -2419,13 +1527,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x42e490e0c04f1be8c8cb9b76f630bf97f662169d",
@@ -2435,13 +1537,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0x8ebe9b0ce09105714e6a006d751faf45c435570b",
@@ -2451,13 +1547,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xb5e5acab644dcbdf64103af723be8d62ccec76f4",
@@ -2467,13 +1557,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xce04ae211d19b8138c7783964aaa1f7addd22275",
@@ -2483,13 +1567,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc",
@@ -2499,13 +1577,17 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": 86011605,
-        "blocks_since_last_signed": 0
-      }
+      "other_voters": 0
+    },
+    {
+      "candidate": "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0
     },
     {
       "candidate": "0xda133da5981bf90e51c35e9dfe5b9f604d65ce47",
@@ -2515,13 +1597,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xe60986d35497291dde76c066df27d56f153cbf06",
@@ -2531,13 +1607,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xe65f06590ee4ed6d814309e5fa014b642b9272bd",
@@ -2547,13 +1617,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 2,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 2
     },
     {
       "candidate": "0xebb849cfe83c46c68ba4c2d6f07a16bca991ea79",
@@ -2563,13 +1627,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     },
     {
       "candidate": "0xfcdcd51159092e923a3011f626f99228923830f1",
@@ -2579,13 +1637,7 @@
       "stake_xdc": 10000000.0,
       "owner_stake_xdc": 10000000.0,
       "votes_xdc": 0.0,
-      "other_voters": 0,
-      "governance": {
-        "name": null,
-        "status": "STANDBY",
-        "last_signed_block": null,
-        "blocks_since_last_signed": null
-      }
+      "other_voters": 0
     }
   ]
 }
