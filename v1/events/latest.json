@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/events.v1.json",
   "version": "1",
-  "generated_at": "2026-11-30T00:13:17Z",
+  "generated_at": "2026-11-30T08:08:49Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -9,6 +9,28 @@
   "license": "CC-BY-4.0",
   "note": "Most recent first. Each change is reported once, when this feed first sees it (checked hourly). Atom feed of everything: feed.xml. One owner's Mainnet events: owners/<owner address, lowercase 0x>.xml.",
   "events": [
+    {
+      "time": "2026-11-30T08:08:49Z",
+      "type": "status_standby",
+      "severity": "warning",
+      "network": "apothem",
+      "title": "xdc0c1f…9155: MASTERNODE → STANDBY",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155",
+      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
+      "id": "e58841a1ca2ad228"
+    },
+    {
+      "time": "2026-11-30T08:08:49Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "apothem",
+      "title": "xdcd6f1…aa68: SLASHED → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "id": "2b3be09adb02c79d"
+    },
     {
       "time": "2026-11-30T00:13:17Z",
       "type": "owner_recovered",
@@ -3286,28 +3308,6 @@
       "candidate": "0x241ff0d3096e2e0b477780f9f551918a06827c05",
       "owner": "0x073e37b3599eeddbed0a45265cd847a20f602332",
       "id": "144d5a7b212c0e70"
-    },
-    {
-      "time": "2026-11-18T02:55:38Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "mainnet",
-      "title": "xdc4e11…95d9: STANDBY → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on mainnet.",
-      "candidate": "0x4e111142fbf2edacc4ab122feb54b031dc3d95d9",
-      "owner": "0x0c4a39e93abdcf32e96bd9734008d950fc61288c",
-      "id": "b81803699d64b815"
-    },
-    {
-      "time": "2026-11-18T02:55:38Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "mainnet",
-      "title": "xdcaf3d…024f: STANDBY → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on mainnet.",
-      "candidate": "0xaf3db8ad8154820303adc6be0d9b10ef8e33024f",
-      "owner": "0xbdb54e5caa88dc7f09e3e38026acdbe3723bb546",
-      "id": "170d66e5f3f63597"
     }
   ]
 }

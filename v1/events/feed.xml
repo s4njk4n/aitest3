@@ -4,8 +4,22 @@
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/v1/events/feed.xml" rel="self"/>
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/"/>
   <id>https://xdcoutpost.xyz/XDC_Open_Data/v1/events/</id>
-  <updated>2026-11-30T00:13:17Z</updated>
+  <updated>2026-11-30T08:08:49Z</updated>
   <author><name>XDC Outpost</name></author>
+  <entry>
+    <title>[warning] xdc0c1f…9155: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:e58841a1ca2ad228</id>
+    <updated>2026-11-30T08:08:49Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[info] xdcd6f1…aa68: SLASHED → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:2b3be09adb02c79d</id>
+    <updated>2026-11-30T08:08:49Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
   <entry>
     <title>[info] Owner xdcc3ce…e9a5 is back to the typical reward</title>
     <id>urn:xdc-open-data:event:d29deac28938674a</id>
@@ -341,19 +355,5 @@
     <updated>2026-11-26T15:09:15Z</updated>
     <category term="owner_recovered"/>
     <content type="text">Epoch 122319: 40.23845 XDC.</content>
-  </entry>
-  <entry>
-    <title>[warning] Owner xdcc3ce…e9a5 earned 88 % of typical</title>
-    <id>urn:xdc-open-data:event:41194ec77d7a1f37</id>
-    <updated>2026-11-26T15:09:15Z</updated>
-    <category term="owner_below_typical"/>
-    <content type="text">Epoch 122317: 36.867812 XDC vs 41.830786 expected for 1 node(s); about 0.12 node(s)' worth missing.</content>
-  </entry>
-  <entry>
-    <title>[warning] xdcf3d1…a275: MASTERNODE → STANDBY</title>
-    <id>urn:xdc-open-data:event:0e876e2d9a165afc</id>
-    <updated>2026-11-26T15:09:15Z</updated>
-    <category term="status_standby"/>
-    <content type="text">Status changed at the current epoch switch on apothem.</content>
   </entry>
 </feed>

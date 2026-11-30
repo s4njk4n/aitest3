@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/yield.v1.json",
   "version": "1",
-  "generated_at": "2026-11-30T00:12:42Z",
+  "generated_at": "2026-11-30T08:08:13Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -15,34 +15,34 @@
   "method_note": "Information only; not financial or investment advice. Past rewards do not predict future rewards. Realised, not modelled: built from the measured rewards in epoch-rewards. The typical node figures use the median single-node owner reward per epoch. Rates are simple annualised (no compounding) and only as good as the window's coverage: check complete and days_covered. Windows are whole UTC days ending with the most recent recorded day, which may be only partly over (so 1d is often incomplete). Owner APR is the owner's measured rewards over the epochs they had eligible nodes, annualised, divided by their own stake per masternode x the average number of masternodes they had (votes from others are excluded, as voters receive 0 %).",
   "typical_masternode": {
     "1d": {
-      "epochs": 7,
-      "epochs_with_typical": 7,
-      "days_covered": 0.2,
+      "epochs": 13,
+      "epochs_with_typical": 13,
+      "days_covered": 0.37,
       "complete": false,
-      "typical_node_reward_per_epoch_xdc": 41.890469,
-      "typical_node_xdc_per_day": 1464.1549,
-      "typical_node_xdc_per_year": 534416.55,
-      "apr_pct_on_min_stake": 5.344
+      "typical_node_reward_per_epoch_xdc": 41.90984,
+      "typical_node_xdc_per_day": 1465.6291,
+      "typical_node_xdc_per_year": 534954.62,
+      "apr_pct_on_min_stake": 5.35
     },
     "7d": {
-      "epochs": 66,
-      "epochs_with_typical": 66,
-      "days_covered": 1.89,
+      "epochs": 72,
+      "epochs_with_typical": 72,
+      "days_covered": 2.06,
       "complete": false,
-      "typical_node_reward_per_epoch_xdc": 41.807053,
-      "typical_node_xdc_per_day": 1461.2394,
-      "typical_node_xdc_per_year": 533352.36,
-      "apr_pct_on_min_stake": 5.334
+      "typical_node_reward_per_epoch_xdc": 41.817502,
+      "typical_node_xdc_per_day": 1462.3999,
+      "typical_node_xdc_per_year": 533775.98,
+      "apr_pct_on_min_stake": 5.338
     },
     "30d": {
-      "epochs": 289,
-      "epochs_with_typical": 289,
-      "days_covered": 8.27,
+      "epochs": 295,
+      "epochs_with_typical": 295,
+      "days_covered": 8.44,
       "complete": false,
-      "typical_node_reward_per_epoch_xdc": 41.851596,
-      "typical_node_xdc_per_day": 1462.7962,
-      "typical_node_xdc_per_year": 533920.63,
-      "apr_pct_on_min_stake": 5.339
+      "typical_node_reward_per_epoch_xdc": 41.85324,
+      "typical_node_xdc_per_day": 1463.6498,
+      "typical_node_xdc_per_year": 534232.16,
+      "apr_pct_on_min_stake": 5.342
     }
   },
   "owners": [
@@ -51,31 +51,31 @@
       "masternodes_now": 26,
       "owner_stake_xdc": 261430000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 7575.045178,
-        "avg_vs_typical": 0.9936,
-        "shortfall_nodes": 1.18,
+        "epochs": 13,
+        "reward_xdc": 13947.194655,
+        "avg_vs_typical": 0.9905,
+        "shortfall_nodes": 3.2,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.281,
-        "avg_masternodes": 26.0
+        "apr_pct": 5.269,
+        "avg_masternodes": 25.85
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 71374.27333,
-        "avg_vs_typical": 0.9949,
-        "shortfall_nodes": 8.73,
+        "epochs": 72,
+        "reward_xdc": 77746.422806,
+        "avg_vs_typical": 0.9942,
+        "shortfall_nodes": 10.75,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.277,
-        "avg_masternodes": 26.0
+        "apr_pct": 5.278,
+        "avg_masternodes": 25.97
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 312066.963532,
-        "avg_vs_typical": 0.9928,
-        "shortfall_nodes": 54.18,
+        "epochs": 295,
+        "reward_xdc": 318439.113008,
+        "avg_vs_typical": 0.9927,
+        "shortfall_nodes": 56.2,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.271,
-        "avg_masternodes": 25.99
+        "apr_pct": 5.274,
+        "avg_masternodes": 25.98
       }
     },
     {
@@ -83,30 +83,30 @@
       "masternodes_now": 16,
       "owner_stake_xdc": 160590000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 4663.268487,
-        "avg_vs_typical": 0.994,
-        "shortfall_nodes": 0.68,
+        "epochs": 13,
+        "reward_xdc": 8677.409989,
+        "avg_vs_typical": 0.9954,
+        "shortfall_nodes": 0.94,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.292,
+        "apr_pct": 5.306,
         "avg_masternodes": 16.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 44034.673265,
+        "epochs": 72,
+        "reward_xdc": 48048.814767,
         "avg_vs_typical": 0.9974,
-        "shortfall_nodes": 2.72,
+        "shortfall_nodes": 2.98,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.3,
+        "apr_pct": 5.304,
         "avg_masternodes": 16.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 192519.13957,
+        "epochs": 295,
+        "reward_xdc": 196533.281072,
         "avg_vs_typical": 0.9951,
-        "shortfall_nodes": 22.85,
+        "shortfall_nodes": 23.11,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.293,
+        "apr_pct": 5.296,
         "avg_masternodes": 16.0
       }
     },
@@ -115,30 +115,30 @@
       "masternodes_now": 16,
       "owner_stake_xdc": 160571000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 4638.376988,
-        "avg_vs_typical": 0.9887,
-        "shortfall_nodes": 1.26,
+        "epochs": 13,
+        "reward_xdc": 8613.395248,
+        "avg_vs_typical": 0.9881,
+        "shortfall_nodes": 2.46,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.265,
+        "apr_pct": 5.267,
         "avg_masternodes": 16.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 43840.709741,
-        "avg_vs_typical": 0.9931,
-        "shortfall_nodes": 7.35,
+        "epochs": 72,
+        "reward_xdc": 47815.728001,
+        "avg_vs_typical": 0.9926,
+        "shortfall_nodes": 8.55,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.278,
+        "apr_pct": 5.279,
         "avg_masternodes": 16.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 190769.699354,
-        "avg_vs_typical": 0.991,
-        "shortfall_nodes": 41.42,
+        "epochs": 295,
+        "reward_xdc": 194744.717614,
+        "avg_vs_typical": 0.9909,
+        "shortfall_nodes": 42.62,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.272,
+        "apr_pct": 5.275,
         "avg_masternodes": 15.92
       }
     },
@@ -147,31 +147,31 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 35260.539106,
-        "avg_vs_typical": 0.9953,
+        "epochs": 295,
+        "reward_xdc": 35512.133744,
+        "avg_vs_typical": 0.9954,
         "shortfall_nodes": 4.51,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.311,
-        "avg_masternodes": 2.93
+        "apr_pct": 5.314,
+        "avg_masternodes": 2.89
       }
     },
     {
@@ -179,30 +179,30 @@
       "masternodes_now": 2,
       "owner_stake_xdc": 20100000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 586.466566,
+        "epochs": 13,
+        "reward_xdc": 1089.655844,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.318,
+        "apr_pct": 5.323,
         "avg_masternodes": 2.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 5518.530942,
+        "epochs": 72,
+        "reward_xdc": 6021.720219,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.307,
+        "apr_pct": 5.311,
         "avg_masternodes": 2.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 24184.548827,
+        "epochs": 295,
+        "reward_xdc": 24687.738104,
         "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.14,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.311,
+        "apr_pct": 5.315,
         "avg_masternodes": 2.0
       }
     },
@@ -211,30 +211,30 @@
       "masternodes_now": 2,
       "owner_stake_xdc": 20000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 584.33103,
-        "avg_vs_typical": 0.9964,
-        "shortfall_nodes": 0.06,
+        "epochs": 13,
+        "reward_xdc": 1081.866533,
+        "avg_vs_typical": 0.9929,
+        "shortfall_nodes": 0.2,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.325,
+        "apr_pct": 5.311,
         "avg_masternodes": 2.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 5497.851253,
-        "avg_vs_typical": 0.9963,
-        "shortfall_nodes": 0.54,
+        "epochs": 72,
+        "reward_xdc": 5995.386756,
+        "avg_vs_typical": 0.9956,
+        "shortfall_nodes": 0.68,
         "zero_reward_epochs": 0,
         "apr_pct": 5.314,
         "avg_masternodes": 2.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 24122.32252,
-        "avg_vs_typical": 0.9972,
-        "shortfall_nodes": 1.69,
+        "epochs": 295,
+        "reward_xdc": 24619.858023,
+        "avg_vs_typical": 0.9971,
+        "shortfall_nodes": 1.83,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.324,
+        "apr_pct": 5.326,
         "avg_masternodes": 2.0
       }
     },
@@ -243,30 +243,30 @@
       "masternodes_now": 2,
       "owner_stake_xdc": 20010000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 586.466566,
+        "epochs": 13,
+        "reward_xdc": 1089.655844,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.341,
+        "apr_pct": 5.347,
         "avg_masternodes": 2.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 5518.530942,
+        "epochs": 72,
+        "reward_xdc": 6021.720219,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.335,
         "avg_masternodes": 2.0
       },
       "30d": {
-        "epochs": 167,
-        "reward_xdc": 13977.224571,
+        "epochs": 173,
+        "reward_xdc": 14480.413848,
         "avg_vs_typical": 0.9997,
         "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.336,
+        "apr_pct": 5.339,
         "avg_masternodes": 2.0
       }
     },
@@ -275,30 +275,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10001100.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.349,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.333,
+        "apr_pct": 5.337,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12095.111293,
+        "epochs": 295,
+        "reward_xdc": 12346.705932,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.342,
         "avg_masternodes": 1.0
       }
     },
@@ -307,30 +307,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12095.111293,
+        "epochs": 295,
+        "reward_xdc": 12346.705932,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.342,
         "avg_masternodes": 1.0
       }
     },
@@ -339,30 +339,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12095.111293,
+        "epochs": 295,
+        "reward_xdc": 12346.705932,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.342,
         "avg_masternodes": 1.0
       }
     },
@@ -371,30 +371,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10100444.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.291,
+        "apr_pct": 5.296,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.28,
+        "apr_pct": 5.285,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12095.111293,
+        "epochs": 295,
+        "reward_xdc": 12346.705932,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.286,
+        "apr_pct": 5.289,
         "avg_masternodes": 1.0
       }
     },
@@ -403,30 +403,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12095.111293,
+        "epochs": 295,
+        "reward_xdc": 12346.705932,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.342,
         "avg_masternodes": 1.0
       }
     },
@@ -435,30 +435,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10025100.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
+        "apr_pct": 5.324,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12093.721117,
+        "epochs": 295,
+        "reward_xdc": 12345.315756,
         "avg_vs_typical": 0.9999,
         "shortfall_nodes": 0.03,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.325,
+        "apr_pct": 5.328,
         "avg_masternodes": 1.0
       }
     },
@@ -467,30 +467,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10025000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2757.856671,
+        "epochs": 72,
+        "reward_xdc": 3009.45131,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.318,
+        "apr_pct": 5.322,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12092.925291,
+        "epochs": 295,
+        "reward_xdc": 12344.51993,
         "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.06,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.325,
+        "apr_pct": 5.328,
         "avg_masternodes": 1.0
       }
     },
@@ -499,30 +499,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12091.964965,
-        "avg_vs_typical": 0.9997,
+        "epochs": 295,
+        "reward_xdc": 12343.559603,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.08,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.338,
+        "apr_pct": 5.341,
         "avg_masternodes": 1.0
       }
     },
@@ -531,30 +531,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12089.308585,
+        "epochs": 295,
+        "reward_xdc": 12340.903224,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.14,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.337,
+        "apr_pct": 5.34,
         "avg_masternodes": 1.0
       }
     },
@@ -563,30 +563,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2758.568661,
-        "avg_vs_typical": 0.9997,
+        "epochs": 72,
+        "reward_xdc": 3010.163299,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.332,
+        "apr_pct": 5.337,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12088.743995,
+        "epochs": 295,
+        "reward_xdc": 12340.338633,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.18,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.336,
+        "apr_pct": 5.34,
         "avg_masternodes": 1.0
       }
     },
@@ -595,30 +595,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2757.848479,
+        "epochs": 72,
+        "reward_xdc": 3009.443118,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.335,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12088.048067,
+        "epochs": 295,
+        "reward_xdc": 12339.642706,
         "avg_vs_typical": 0.9994,
         "shortfall_nodes": 0.2,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.336,
+        "apr_pct": 5.339,
         "avg_masternodes": 1.0
       }
     },
@@ -627,30 +627,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10025001.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
+        "epochs": 13,
+        "reward_xdc": 542.689477,
+        "avg_vs_typical": 0.9961,
+        "shortfall_nodes": 0.05,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.315,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2752.924261,
-        "avg_vs_typical": 0.9977,
-        "shortfall_nodes": 0.16,
+        "epochs": 72,
+        "reward_xdc": 3002.380455,
+        "avg_vs_typical": 0.9972,
+        "shortfall_nodes": 0.21,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.308,
+        "apr_pct": 5.309,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12071.052951,
-        "avg_vs_typical": 0.998,
-        "shortfall_nodes": 0.65,
+        "epochs": 295,
+        "reward_xdc": 12320.509145,
+        "avg_vs_typical": 0.9979,
+        "shortfall_nodes": 0.7,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.315,
+        "apr_pct": 5.318,
         "avg_masternodes": 1.0
       }
     },
@@ -659,30 +659,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10025001.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2750.057775,
-        "avg_vs_typical": 0.9967,
+        "epochs": 72,
+        "reward_xdc": 3001.652413,
+        "avg_vs_typical": 0.997,
         "shortfall_nodes": 0.23,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.302,
+        "apr_pct": 5.308,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 289,
-        "reward_xdc": 12068.842916,
-        "avg_vs_typical": 0.9978,
+        "epochs": 295,
+        "reward_xdc": 12320.437554,
+        "avg_vs_typical": 0.9979,
         "shortfall_nodes": 0.7,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.314,
+        "apr_pct": 5.318,
         "avg_masternodes": 1.0
       }
     },
@@ -691,30 +691,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 292.518089,
-        "avg_vs_typical": 0.9976,
+        "epochs": 13,
+        "reward_xdc": 544.112728,
+        "avg_vs_typical": 0.9987,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2752.228974,
-        "avg_vs_typical": 0.9975,
+        "epochs": 72,
+        "reward_xdc": 3003.823613,
+        "avg_vs_typical": 0.9977,
         "shortfall_nodes": 0.2,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
+        "apr_pct": 5.325,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 288,
-        "reward_xdc": 12024.499473,
-        "avg_vs_typical": 0.9976,
+        "epochs": 294,
+        "reward_xdc": 12276.094112,
+        "avg_vs_typical": 0.9977,
         "shortfall_nodes": 0.77,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.326,
+        "apr_pct": 5.33,
         "avg_masternodes": 1.0
       }
     },
@@ -723,30 +723,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2758.534239,
-        "avg_vs_typical": 0.9997,
+        "epochs": 72,
+        "reward_xdc": 3010.128878,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.332,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 275,
-        "reward_xdc": 11501.980175,
+        "epochs": 281,
+        "reward_xdc": 11753.574813,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.14,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.336,
+        "apr_pct": 5.339,
         "avg_masternodes": 1.0
       }
     },
@@ -755,30 +755,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 291.093787,
-        "avg_vs_typical": 0.9927,
-        "shortfall_nodes": 0.05,
+        "epochs": 13,
+        "reward_xdc": 540.540662,
+        "avg_vs_typical": 0.9922,
+        "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.305,
+        "apr_pct": 5.307,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2750.701683,
-        "avg_vs_typical": 0.9969,
-        "shortfall_nodes": 0.23,
+        "epochs": 72,
+        "reward_xdc": 3000.148558,
+        "avg_vs_typical": 0.9965,
+        "shortfall_nodes": 0.28,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.317,
+        "apr_pct": 5.319,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 270,
-        "reward_xdc": 11258.604164,
-        "avg_vs_typical": 0.9965,
-        "shortfall_nodes": 1.07,
+        "epochs": 276,
+        "reward_xdc": 11508.051039,
+        "avg_vs_typical": 0.9964,
+        "shortfall_nodes": 1.12,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
+        "apr_pct": 5.322,
         "avg_masternodes": 1.0
       }
     },
@@ -787,30 +787,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2758.555804,
-        "avg_vs_typical": 0.9997,
+        "epochs": 72,
+        "reward_xdc": 3010.150442,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.332,
+        "apr_pct": 5.337,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 267,
-        "reward_xdc": 11169.348214,
+        "epochs": 273,
+        "reward_xdc": 11420.942853,
         "avg_vs_typical": 0.9997,
         "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.337,
+        "apr_pct": 5.34,
         "avg_masternodes": 1.0
       }
     },
@@ -819,30 +819,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2752.804158,
-        "avg_vs_typical": 0.9977,
+        "epochs": 72,
+        "reward_xdc": 3004.398797,
+        "avg_vs_typical": 0.9979,
         "shortfall_nodes": 0.17,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.321,
+        "apr_pct": 5.326,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 262,
-        "reward_xdc": 10948.590619,
+        "epochs": 268,
+        "reward_xdc": 11200.185257,
         "avg_vs_typical": 0.999,
         "shortfall_nodes": 0.28,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.334,
         "avg_masternodes": 1.0
       }
     },
@@ -851,30 +851,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 291.092332,
-        "avg_vs_typical": 0.9927,
-        "shortfall_nodes": 0.05,
+        "epochs": 13,
+        "reward_xdc": 541.272362,
+        "avg_vs_typical": 0.9935,
+        "shortfall_nodes": 0.09,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.305,
+        "apr_pct": 5.315,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2744.522486,
-        "avg_vs_typical": 0.9947,
-        "shortfall_nodes": 0.37,
+        "epochs": 72,
+        "reward_xdc": 2994.702516,
+        "avg_vs_typical": 0.9946,
+        "shortfall_nodes": 0.41,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.305,
+        "apr_pct": 5.309,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 252,
-        "reward_xdc": 10523.909112,
-        "avg_vs_typical": 0.9983,
-        "shortfall_nodes": 0.45,
+        "epochs": 258,
+        "reward_xdc": 10774.089142,
+        "avg_vs_typical": 0.9982,
+        "shortfall_nodes": 0.49,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
+        "apr_pct": 5.33,
         "avg_masternodes": 1.0
       }
     },
@@ -883,30 +883,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 292.524175,
-        "avg_vs_typical": 0.9976,
+        "epochs": 13,
+        "reward_xdc": 544.118814,
+        "avg_vs_typical": 0.9987,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2757.859553,
+        "epochs": 72,
+        "reward_xdc": 3009.454191,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.335,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 218,
-        "reward_xdc": 10086.604548,
-        "avg_vs_typical": 0.9958,
+        "epochs": 224,
+        "reward_xdc": 10338.199187,
+        "avg_vs_typical": 0.9959,
         "shortfall_nodes": 1.13,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.317,
+        "apr_pct": 5.321,
         "avg_masternodes": 1.11
       }
     },
@@ -915,30 +915,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 237,
-        "reward_xdc": 9911.609924,
+        "epochs": 243,
+        "reward_xdc": 10163.204562,
         "avg_vs_typical": 0.9999,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.335,
+        "apr_pct": 5.339,
         "avg_masternodes": 1.0
       }
     },
@@ -947,30 +947,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 236,
-        "reward_xdc": 9872.582478,
+        "epochs": 242,
+        "reward_xdc": 10124.177116,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.337,
+        "apr_pct": 5.34,
         "avg_masternodes": 1.0
       }
     },
@@ -979,30 +979,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 208,
-        "reward_xdc": 8702.541021,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
         "apr_pct": 5.338,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 214,
+        "reward_xdc": 8954.13566,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.341,
         "avg_masternodes": 1.0
       }
     },
@@ -1011,30 +1011,62 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 292.518089,
-        "avg_vs_typical": 0.9976,
+        "epochs": 13,
+        "reward_xdc": 544.112728,
+        "avg_vs_typical": 0.9987,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2757.841727,
+        "epochs": 72,
+        "reward_xdc": 3009.436366,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.335,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 206,
-        "reward_xdc": 8617.768181,
+        "epochs": 212,
+        "reward_xdc": 8869.362819,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.12,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.337,
+        "apr_pct": 5.34,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0x1b7b6ac4696315722cefce201bb629a670860391",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10000000.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.35,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.338,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 208,
+        "reward_xdc": 8703.013977,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.341,
         "avg_masternodes": 1.0
       }
     },
@@ -1051,34 +1083,34 @@
       }
     },
     {
-      "owner": "0x1b7b6ac4696315722cefce201bb629a670860391",
+      "owner": "0x40da05d4f0b9d18ef80b19597d7889e3d752d394",
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 202,
-        "reward_xdc": 8451.419338,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
         "apr_pct": 5.338,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 186,
+        "reward_xdc": 7787.596861,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.344,
         "avg_masternodes": 1.0
       }
     },
@@ -1092,38 +1124,6 @@
         "avg_vs_typical": 0.9999,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0
-      }
-    },
-    {
-      "owner": "0x40da05d4f0b9d18ef80b19597d7889e3d752d394",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10000000.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 180,
-        "reward_xdc": 7536.002223,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.341,
-        "avg_masternodes": 1.0
       }
     },
     {
@@ -1143,30 +1143,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 290.389982,
-        "avg_vs_typical": 0.9903,
-        "shortfall_nodes": 0.08,
+        "epochs": 13,
+        "reward_xdc": 541.288673,
+        "avg_vs_typical": 0.9935,
+        "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.292,
+        "apr_pct": 5.315,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2736.697886,
-        "avg_vs_typical": 0.9918,
-        "shortfall_nodes": 0.58,
+        "epochs": 72,
+        "reward_xdc": 2987.596577,
+        "avg_vs_typical": 0.9923,
+        "shortfall_nodes": 0.6,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.29,
+        "apr_pct": 5.297,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 171,
-        "reward_xdc": 7092.79645,
-        "avg_vs_typical": 0.991,
-        "shortfall_nodes": 1.62,
+        "epochs": 177,
+        "reward_xdc": 7343.695141,
+        "avg_vs_typical": 0.9912,
+        "shortfall_nodes": 1.64,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.292,
+        "apr_pct": 5.296,
         "avg_masternodes": 1.0
       }
     },
@@ -1175,30 +1175,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 292.523504,
-        "avg_vs_typical": 0.9976,
+        "epochs": 13,
+        "reward_xdc": 544.118143,
+        "avg_vs_typical": 0.9987,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2757.848367,
+        "epochs": 72,
+        "reward_xdc": 3009.443006,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.335,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 167,
-        "reward_xdc": 6987.158591,
+        "epochs": 173,
+        "reward_xdc": 7238.75323,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.338,
+        "apr_pct": 5.341,
         "avg_masternodes": 1.0
       }
     },
@@ -1207,30 +1207,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 292.518089,
-        "avg_vs_typical": 0.9976,
+        "epochs": 13,
+        "reward_xdc": 544.112728,
+        "avg_vs_typical": 0.9987,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2758.550277,
-        "avg_vs_typical": 0.9997,
+        "epochs": 72,
+        "reward_xdc": 3010.144916,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.332,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 167,
-        "reward_xdc": 6986.810538,
+        "epochs": 173,
+        "reward_xdc": 7238.405176,
         "avg_vs_typical": 0.9995,
         "shortfall_nodes": 0.1,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.337,
+        "apr_pct": 5.341,
         "avg_masternodes": 1.0
       }
     },
@@ -1239,30 +1239,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 158,
-        "reward_xdc": 6613.274547,
+        "epochs": 164,
+        "reward_xdc": 6864.869186,
         "avg_vs_typical": 0.9999,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.34,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       }
     },
@@ -1271,30 +1271,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2758.554458,
-        "avg_vs_typical": 0.9997,
+        "epochs": 72,
+        "reward_xdc": 3010.149097,
+        "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.02,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.332,
+        "apr_pct": 5.336,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 158,
-        "reward_xdc": 6612.589696,
+        "epochs": 164,
+        "reward_xdc": 6864.184334,
         "avg_vs_typical": 0.9998,
         "shortfall_nodes": 0.04,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.343,
         "avg_masternodes": 1.0
       }
     },
@@ -1303,30 +1303,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 158,
-        "reward_xdc": 6611.679804,
-        "avg_vs_typical": 0.9996,
+        "epochs": 164,
+        "reward_xdc": 6863.274443,
+        "avg_vs_typical": 0.9997,
         "shortfall_nodes": 0.06,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.339,
+        "apr_pct": 5.342,
         "avg_masternodes": 1.0
       }
     },
@@ -1343,6 +1343,294 @@
       }
     },
     {
+      "owner": "0x0439d206c7063c5f6e9c5d8d0b8d72b9694260b9",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0x6c26d244eff70cdadb23fb804e857940224282e7",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0x7dbbeb843d14eb9f90e61d9b9d1be057b633c18d",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xa8d415e758da80d25d590940b74986d7371c70ea",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xa942dacd45464320d70affa8049076151ac31622",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xcad4221e8f75c27f8bcb16f80b891fb90c6bf732",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xe5d0f918866941b5616fb8628dd7f2701520b529",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xf1465e15e9f77deda43587476290365d76b40ecf",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10025002.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.336,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.324,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 157,
+        "reward_xdc": 6573.585824,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.331,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
+      "owner": "0xb792d739bc989a571a80a70bc0a7269fa4df14be",
+      "masternodes_now": 1,
+      "owner_stake_xdc": 10000000.0,
+      "1d": {
+        "epochs": 13,
+        "reward_xdc": 544.827922,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.35,
+        "avg_masternodes": 1.0
+      },
+      "7d": {
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.338,
+        "avg_masternodes": 1.0
+      },
+      "30d": {
+        "epochs": 153,
+        "reward_xdc": 6405.928296,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0,
+        "apr_pct": 5.344,
+        "avg_masternodes": 1.0
+      }
+    },
+    {
       "owner": "0x46d6f1f1eaddeada861d795fb7cde374420851ed",
       "masternodes_now": 0,
       "owner_stake_xdc": null,
@@ -1352,262 +1640,6 @@
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0
-      }
-    },
-    {
-      "owner": "0x0439d206c7063c5f6e9c5d8d0b8d72b9694260b9",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0x6c26d244eff70cdadb23fb804e857940224282e7",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0x7dbbeb843d14eb9f90e61d9b9d1be057b633c18d",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0xa8d415e758da80d25d590940b74986d7371c70ea",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0xa942dacd45464320d70affa8049076151ac31622",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0xcad4221e8f75c27f8bcb16f80b891fb90c6bf732",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0xe5d0f918866941b5616fb8628dd7f2701520b529",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
-      }
-    },
-    {
-      "owner": "0xf1465e15e9f77deda43587476290365d76b40ecf",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10025002.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.331,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.32,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 151,
-        "reward_xdc": 6321.991185,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.328,
-        "avg_masternodes": 1.0
       }
     },
     {
@@ -1668,38 +1700,6 @@
         "avg_vs_typical": 0.9996,
         "shortfall_nodes": 0.06,
         "zero_reward_epochs": 0
-      }
-    },
-    {
-      "owner": "0xb792d739bc989a571a80a70bc0a7269fa4df14be",
-      "masternodes_now": 1,
-      "owner_stake_xdc": 10000000.0,
-      "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
-        "avg_masternodes": 1.0
-      },
-      "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
-        "avg_masternodes": 1.0
-      },
-      "30d": {
-        "epochs": 147,
-        "reward_xdc": 6154.333657,
-        "avg_vs_typical": 1.0,
-        "shortfall_nodes": 0.0,
-        "zero_reward_epochs": 0,
-        "apr_pct": 5.341,
-        "avg_masternodes": 1.0
       }
     },
     {
@@ -1779,30 +1779,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000000.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 293.233283,
+        "epochs": 13,
+        "reward_xdc": 544.827922,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.344,
+        "apr_pct": 5.35,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2759.265471,
+        "epochs": 72,
+        "reward_xdc": 3010.86011,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.334,
+        "apr_pct": 5.338,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 116,
-        "reward_xdc": 4851.821011,
+        "epochs": 122,
+        "reward_xdc": 5103.415649,
         "avg_vs_typical": 1.0,
         "shortfall_nodes": 0.0,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.336,
+        "apr_pct": 5.34,
         "avg_masternodes": 1.0
       }
     },
@@ -1810,10 +1810,24 @@
       "owner": "0x1442fee459ed2aa40e645045ccba3e84f12f2211",
       "masternodes_now": 0,
       "owner_stake_xdc": null,
+      "1d": {
+        "epochs": 2,
+        "reward_xdc": 83.755462,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0
+      },
+      "7d": {
+        "epochs": 2,
+        "reward_xdc": 83.755462,
+        "avg_vs_typical": 1.0,
+        "shortfall_nodes": 0.0,
+        "zero_reward_epochs": 0
+      },
       "30d": {
-        "epochs": 115,
-        "reward_xdc": 4802.851195,
-        "avg_vs_typical": 0.9985,
+        "epochs": 117,
+        "reward_xdc": 4886.606658,
+        "avg_vs_typical": 0.9986,
         "shortfall_nodes": 0.19,
         "zero_reward_epochs": 0
       }
@@ -1823,30 +1837,30 @@
       "masternodes_now": 1,
       "owner_stake_xdc": 10000888.0,
       "1d": {
-        "epochs": 7,
-        "reward_xdc": 267.702223,
-        "avg_vs_typical": 0.913,
-        "shortfall_nodes": 0.61,
+        "epochs": 13,
+        "reward_xdc": 506.550766,
+        "avg_vs_typical": 0.9298,
+        "shortfall_nodes": 0.91,
         "zero_reward_epochs": 0,
-        "apr_pct": 4.878,
+        "apr_pct": 4.973,
         "avg_masternodes": 1.0
       },
       "7d": {
-        "epochs": 66,
-        "reward_xdc": 2652.572821,
-        "avg_vs_typical": 0.9614,
-        "shortfall_nodes": 2.55,
+        "epochs": 72,
+        "reward_xdc": 2891.421365,
+        "avg_vs_typical": 0.9604,
+        "shortfall_nodes": 2.85,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.127,
+        "apr_pct": 5.126,
         "avg_masternodes": 1.0
       },
       "30d": {
-        "epochs": 66,
-        "reward_xdc": 2652.572821,
-        "avg_vs_typical": 0.9614,
-        "shortfall_nodes": 2.55,
+        "epochs": 72,
+        "reward_xdc": 2891.421365,
+        "avg_vs_typical": 0.9604,
+        "shortfall_nodes": 2.85,
         "zero_reward_epochs": 0,
-        "apr_pct": 5.127,
+        "apr_pct": 5.126,
         "avg_masternodes": 1.0
       }
     },
