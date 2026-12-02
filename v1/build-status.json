@@ -1,15 +1,15 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/build-status.v1.json",
-  "last_build_at": "2026-12-01T10:49:09Z",
+  "last_build_at": "2026-12-02T08:55:51Z",
   "steps": {
     "epoch_rewards": {
       "ok": true,
-      "result": "Processed epochs 122392..122397; chain is at epoch 122501",
+      "result": "Processed epochs 122398..122403; chain is at epoch 122536",
       "notes": []
     },
     "validators": {
       "ok": true,
-      "result": "Updated (381 candidates, 127 owners, with governance data)",
+      "result": "Updated (380 candidates, 126 owners, with governance data)",
       "notes": [
         "Governance site's last-signed data looks stale (most masternodes would be flagged); not_signing_recently left out this run"
       ]
@@ -21,12 +21,12 @@
     },
     "yield": {
       "ok": true,
-      "result": "Updated (1462.496 XDC/day per typical node over 8.79 days)",
+      "result": "Updated (1464.572 XDC/day per typical node over 8.94 days)",
       "notes": []
     },
     "clients": {
       "ok": true,
-      "result": "Updated (mainnet: 486 nodes reporting, 0 upcoming upgrade(s))",
+      "result": "Updated (mainnet: 488 nodes reporting, 0 upcoming upgrade(s))",
       "notes": [
         "Network config at v2.7.1 unavailable: HTTP Error 404: Not Found",
         "mainnet stats https://stats1.xinfin.network: HTTP Error 404: Not Found",
@@ -45,7 +45,7 @@
     },
     "events": {
       "ok": true,
-      "result": "4 new event(s), 3 owner feed(s) updated, 3 feed file(s) written",
+      "result": "24 new event(s), 14 owner feed(s) updated, 14 feed file(s) written",
       "notes": []
     },
     "catalog": {
