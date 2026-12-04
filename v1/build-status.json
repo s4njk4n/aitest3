@@ -1,16 +1,20 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/build-status.v1.json",
-  "last_build_at": "2026-12-04T16:56:12Z",
+  "last_build_at": "2026-12-04T23:52:25Z",
   "steps": {
     "epoch_rewards": {
       "ok": true,
-      "result": "Processed epochs 122416..122421; chain is at epoch 122616",
-      "notes": []
+      "result": "Processed epochs 122622..122627; chain is at epoch 122627",
+      "notes": [
+        "Skipped epochs 122422..122621 (too far behind)"
+      ]
     },
     "validators": {
       "ok": true,
       "result": "Updated (380 candidates, 126 owners, with governance data)",
-      "notes": []
+      "notes": [
+        "Governance site's last-signed data looks stale (most masternodes would be flagged); not_signing_recently left out this run"
+      ]
     },
     "validators_apothem": {
       "ok": true,
@@ -21,7 +25,7 @@
     },
     "yield": {
       "ok": true,
-      "result": "Updated (1470.0093 XDC/day per typical node over 9.42 days)",
+      "result": "Updated (1484.4217 XDC/day per typical node over 9.5 days)",
       "notes": []
     },
     "clients": {
@@ -45,7 +49,7 @@
     },
     "events": {
       "ok": true,
-      "result": "4 new event(s), 0 owner feed(s) updated",
+      "result": "0 new event(s), 0 owner feed(s) updated",
       "notes": []
     },
     "catalog": {
