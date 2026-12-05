@@ -4,8 +4,36 @@
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/v1/events/feed.xml" rel="self"/>
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/"/>
   <id>https://xdcoutpost.xyz/XDC_Open_Data/v1/events/</id>
-  <updated>2026-12-04T16:59:30Z</updated>
+  <updated>2026-12-05T07:38:32Z</updated>
   <author><name>XDC Outpost</name></author>
+  <entry>
+    <title>[warning] xdcff2b…41c0: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:7d418e7b500173db</id>
+    <updated>2026-12-05T07:38:32Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[warning] xdc1a1b…fa73: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:87a01e83ec977f89</id>
+    <updated>2026-12-05T07:38:32Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[info] xdcebaa…90f6: SLASHED → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:65356d89b51e5862</id>
+    <updated>2026-12-05T07:38:32Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[info] xdcd03d…83fc: SLASHED → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:b058ec3f4dec877c</id>
+    <updated>2026-12-05T07:38:32Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
   <entry>
     <title>[critical] xdcebaa…90f6: MASTERNODE → SLASHED</title>
     <id>urn:xdc-open-data:event:5c55c9bf060c928f</id>
@@ -325,34 +353,6 @@
     <title>[info] xdc9200…b99f: SLASHED → MASTERNODE</title>
     <id>urn:xdc-open-data:event:dc307d229e90867b</id>
     <updated>2026-12-02T08:58:58Z</updated>
-    <category term="status_masternode"/>
-    <content type="text">Status changed at the current epoch switch on mainnet.</content>
-  </entry>
-  <entry>
-    <title>[info] Owner xdcc3ce…e9a5 is back to the typical reward</title>
-    <id>urn:xdc-open-data:event:70724f897d9fc6f1</id>
-    <updated>2026-12-01T10:55:10Z</updated>
-    <category term="owner_recovered"/>
-    <content type="text">Epoch 122394: 41.238742 XDC.</content>
-  </entry>
-  <entry>
-    <title>[warning] Owner xdcc3ce…e9a5 earned 90 % of typical</title>
-    <id>urn:xdc-open-data:event:48dfc4b4ee46df20</id>
-    <updated>2026-12-01T10:55:10Z</updated>
-    <category term="owner_below_typical"/>
-    <content type="text">Epoch 122393: 37.767221 XDC vs 42.042755 expected for 1 node(s); about 0.1 node(s)' worth missing.</content>
-  </entry>
-  <entry>
-    <title>[critical] xdc9200…b99f: MASTERNODE → SLASHED</title>
-    <id>urn:xdc-open-data:event:1885e9c0df9a43fd</id>
-    <updated>2026-12-01T10:55:10Z</updated>
-    <category term="status_slashed"/>
-    <content type="text">Status changed at the current epoch switch on mainnet.</content>
-  </entry>
-  <entry>
-    <title>[info] xdcd5bb…41e4: STANDBY → MASTERNODE</title>
-    <id>urn:xdc-open-data:event:a74063687856b8f0</id>
-    <updated>2026-12-01T10:55:10Z</updated>
     <category term="status_masternode"/>
     <content type="text">Status changed at the current epoch switch on mainnet.</content>
   </entry>
