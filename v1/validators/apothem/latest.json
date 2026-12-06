@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/validators.v1.json",
   "version": "1",
-  "generated_at": "2026-12-05T23:16:13Z",
+  "generated_at": "2026-12-06T07:25:40Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -17,9 +17,9 @@
   "governance_note": "The governance object on each candidate comes from the XDC governance dApp API (https://master.apothem.network/api): the last block the node signed, as seen by that site's crawler, the data centre registered there. not_signing_recently means a MASTERNODE has not signed for more than 1800 blocks (about an hour); it is left out when that site's data looks out of date. The governance site numbers epochs by block number, which differs from the XDPoS 2.0 epoch numbers (by consensus round) used everywhere in this feed.",
   "history_note": "history_7d / history_30d on each candidate count epochs recorded by this feed in the last 7 / 30 UTC days ending on the most recent recorded day: epochs it was an eligible masternode and epochs it was slashed. They fill up as the feed runs, or after a backfill.",
   "summary": {
-    "block_number": 86272572,
-    "epoch": 96563,
-    "epoch_switch_block": 86272513,
+    "block_number": 86286836,
+    "epoch": 96578,
+    "epoch_switch_block": 86285942,
     "candidates": 140,
     "by_status": {
       "MASTERNODE": {
@@ -251,7 +251,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -268,8 +268,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286825,
+        "blocks_since_last_signed": 11
       },
       "not_signing_recently": false
     },
@@ -285,7 +285,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -302,8 +302,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -319,8 +319,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -336,7 +336,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -353,7 +353,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -370,7 +370,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -387,7 +387,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -404,8 +404,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -421,7 +421,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -438,7 +438,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -455,7 +455,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -472,8 +472,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -489,7 +489,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -506,7 +506,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -523,8 +523,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
-        "blocks_since_last_signed": 0
+        "last_signed_block": 86286825,
+        "blocks_since_last_signed": 11
       },
       "not_signing_recently": false
     },
@@ -540,8 +540,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -557,7 +557,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -574,7 +574,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -591,7 +591,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -608,7 +608,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -625,8 +625,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -642,7 +642,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -659,7 +659,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -676,7 +676,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -693,7 +693,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -710,7 +710,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -727,8 +727,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -744,8 +744,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -761,8 +761,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -778,8 +778,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -795,7 +795,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -812,7 +812,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -829,7 +829,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -846,7 +846,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -863,7 +863,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -880,7 +880,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -897,7 +897,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -914,7 +914,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -931,8 +931,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -948,8 +948,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -965,7 +965,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -982,7 +982,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -999,7 +999,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1016,8 +1016,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1033,8 +1033,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1050,8 +1050,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1067,8 +1067,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1084,7 +1084,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1101,7 +1101,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1118,7 +1118,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1135,7 +1135,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1152,8 +1152,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1169,8 +1169,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1186,7 +1186,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1203,7 +1203,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1220,7 +1220,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1237,7 +1237,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1254,7 +1254,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1271,8 +1271,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1288,8 +1288,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1305,7 +1305,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1322,7 +1322,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1339,7 +1339,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1356,8 +1356,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1373,7 +1373,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1390,8 +1390,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1407,7 +1407,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1424,7 +1424,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1441,7 +1441,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1458,7 +1458,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1475,7 +1475,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1492,7 +1492,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1509,7 +1509,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1526,7 +1526,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1543,7 +1543,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1560,8 +1560,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1577,7 +1577,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1594,7 +1594,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1611,7 +1611,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1628,7 +1628,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1645,7 +1645,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1662,8 +1662,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1679,8 +1679,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1696,8 +1696,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1713,7 +1713,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1730,7 +1730,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1747,7 +1747,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1764,7 +1764,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1781,7 +1781,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1798,8 +1798,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1815,7 +1815,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1832,7 +1832,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1849,7 +1849,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1866,7 +1866,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1883,7 +1883,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1900,7 +1900,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1917,7 +1917,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1934,7 +1934,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1951,7 +1951,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -1968,8 +1968,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -1985,7 +1985,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -2002,8 +2002,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -2019,8 +2019,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286825,
+        "blocks_since_last_signed": 11
       },
       "not_signing_recently": false
     },
@@ -2036,8 +2036,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -2053,7 +2053,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
@@ -2070,8 +2070,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       },
       "not_signing_recently": false
     },
@@ -2087,8 +2087,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2103,8 +2103,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2119,7 +2119,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2135,8 +2135,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2151,8 +2151,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2167,7 +2167,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2183,7 +2183,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2199,8 +2199,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2215,8 +2215,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2231,7 +2231,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2247,7 +2247,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2263,7 +2263,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2279,7 +2279,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2296,7 +2296,7 @@
         "name": null,
         "status": "STANDBY",
         "last_signed_block": 84332985,
-        "blocks_since_last_signed": 1939587
+        "blocks_since_last_signed": 1953851
       }
     },
     {
@@ -2312,7 +2312,7 @@
         "name": null,
         "status": "STANDBY",
         "last_signed_block": 86117580,
-        "blocks_since_last_signed": 154992
+        "blocks_since_last_signed": 169256
       }
     },
     {
@@ -2328,7 +2328,7 @@
         "name": null,
         "status": "STANDBY",
         "last_signed_block": 86143095,
-        "blocks_since_last_signed": 129477
+        "blocks_since_last_signed": 143741
       }
     },
     {
@@ -2424,7 +2424,7 @@
         "name": null,
         "status": "STANDBY",
         "last_signed_block": 86260335,
-        "blocks_since_last_signed": 12237
+        "blocks_since_last_signed": 26501
       }
     },
     {
@@ -2455,8 +2455,8 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272560,
-        "blocks_since_last_signed": 12
+        "last_signed_block": 86286840,
+        "blocks_since_last_signed": 0
       }
     },
     {
@@ -2487,7 +2487,7 @@
       "governance": {
         "name": null,
         "status": "STANDBY",
-        "last_signed_block": 86272575,
+        "last_signed_block": 86286840,
         "blocks_since_last_signed": 0
       }
     },
@@ -2568,7 +2568,7 @@
         "name": null,
         "status": "STANDBY",
         "last_signed_block": 86086545,
-        "blocks_since_last_signed": 186027
+        "blocks_since_last_signed": 200291
       }
     },
     {
