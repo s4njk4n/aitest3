@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/events.v1.json",
   "version": "1",
-  "generated_at": "2026-12-11T03:25:45Z",
+  "generated_at": "2026-12-11T20:49:26Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -9,6 +9,94 @@
   "license": "CC-BY-4.0",
   "note": "Most recent first. Each change is reported once, when this feed first sees it (checked hourly). Atom feed of everything: feed.xml. One owner's Mainnet events: owners/<owner address, lowercase 0x>.xml.",
   "events": [
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "owner_recovered",
+      "severity": "info",
+      "network": "mainnet",
+      "title": "Owner xdc073e…2332 is back to the typical reward",
+      "detail": "Epoch 122714: 41.73216 XDC.",
+      "owner": "0x073e37b3599eeddbed0a45265cd847a20f602332",
+      "epoch": 122714,
+      "id": "0291230dfc71c267"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "owner_below_typical",
+      "severity": "warning",
+      "network": "mainnet",
+      "title": "Owner xdc073e…2332 earned 76 % of typical",
+      "detail": "Epoch 122713: 32.305433 XDC vs 42.584435 expected for 1 node(s); about 0.24 node(s)' worth missing.",
+      "owner": "0x073e37b3599eeddbed0a45265cd847a20f602332",
+      "epoch": 122713,
+      "id": "6d2ed00109651d67"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_slashed",
+      "severity": "critical",
+      "network": "apothem",
+      "title": "xdcb5e5…76f4: MASTERNODE → SLASHED",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xb5e5acab644dcbdf64103af723be8d62ccec76f4",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "id": "27d91c2dbd18faec"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_standby",
+      "severity": "warning",
+      "network": "apothem",
+      "title": "xdcff2b…41c0: MASTERNODE → STANDBY",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xff2bdd428f765cc5592eec019cb7ffff886e41c0",
+      "owner": "0x5417acc5fe0693b5e73565f5ea6647eb176e7258",
+      "id": "575d2b923c82dc9d"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "apothem",
+      "title": "xdcd6f1…aa68: SLASHED → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "id": "6596a410e9d8bcdc"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "apothem",
+      "title": "xdcd03d…83fc: SLASHED → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "id": "91170ef81c79f37f"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_standby",
+      "severity": "warning",
+      "network": "mainnet",
+      "title": "xdc9fce…e6ec: MASTERNODE → STANDBY",
+      "detail": "Status changed at the current epoch switch on mainnet.",
+      "candidate": "0x9fce52c5c451599235c17bc37e99f846d25ee6ec",
+      "owner": "0x260d432a6c7af08dfc894e481f576d9174a30b85",
+      "id": "3d702f93e2bbea1d"
+    },
+    {
+      "time": "2026-12-11T20:49:26Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "mainnet",
+      "title": "xdc370b…0481: SLASHED → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on mainnet.",
+      "candidate": "0x370b541c7a48ec62f55bf45819a98f3f14640481",
+      "owner": "0x8fda661df251b4c3b4e1e832d426c6f889878529",
+      "id": "ca973945d2ba9f0e"
+    },
     {
       "time": "2026-12-11T03:25:45Z",
       "type": "status_slashed",
@@ -3220,94 +3308,6 @@
       "owner": "0x4ffd3ba6ff14a759d4077a9e3932e9627fe4e2cd",
       "epoch": 122003,
       "id": "1fc02507e71f9937"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_standby",
-      "severity": "warning",
-      "network": "apothem",
-      "title": "xdc9b0e…b2e0: MASTERNODE → STANDBY",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x9b0e0dcef19291482c355f53e6548ac4f161b2e0",
-      "owner": "0x01d072929eda7fd085c2f5cf8bdf813debf78aa3",
-      "id": "61a5e66d2bee6c3d"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_standby",
-      "severity": "warning",
-      "network": "apothem",
-      "title": "xdc90c8…2f04: MASTERNODE → STANDBY",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x90c87c9ff588e9268a1c7c79a5986886e98c2f04",
-      "owner": "0x38b20a2594939531373efcd2e6aa54d03fc534be",
-      "id": "37492f1e1e151b64"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_standby",
-      "severity": "warning",
-      "network": "apothem",
-      "title": "xdc4a7c…739a: MASTERNODE → STANDBY",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x4a7c23a8cedfa42a828d4887378c921ffeaf739a",
-      "owner": "0x63be61c0955d080cfd3e78fd12c2821dccff48fb",
-      "id": "f33bc6146b4b8303"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_standby",
-      "severity": "warning",
-      "network": "apothem",
-      "title": "xdc1f91…eb20: MASTERNODE → STANDBY",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x1f9143c47f4e8c602a66206a41eae49518f5eb20",
-      "owner": "0x5fbd60e6458424950a0d8fa18cc3b27c5c6df4ac",
-      "id": "5265ffd77efd6a8d"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdcaeab…9bcf: SLASHED → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0xaeab361123d43cfb341e1ed4ff9da2cda1919bcf",
-      "owner": "0x84986ed7e0bca46d7a6a8e1725196f86cbfe77a3",
-      "id": "060cbf8b597a2614"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdc977b…de0f: SLASHED → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x977b24d5ff77a4dddb93a2c0f96c96547b3dde0f",
-      "owner": "0x86daa012decfff2abb7552d5a5629c8deee4c891",
-      "id": "3ea2d191221f57ed"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdc28f0…65e7: SLASHED → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x28f0c3fe9c3dc810b0b7ee39dc3f4a0af6cb65e7",
-      "owner": "0x5ed43160f7fecd4040abff0791e5e5a9b0831a13",
-      "id": "280da11012e4791d"
-    },
-    {
-      "time": "2026-11-19T20:32:58Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdc0eb4…82fc: SLASHED → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x0eb4d381d8c54ec7f1fe975a772174c2fcf082fc",
-      "owner": "0x934bdd6fb291b9571cb22ea0ce8bf1ccf84f1b87",
-      "id": "5595c499187c5d1d"
     }
   ]
 }
