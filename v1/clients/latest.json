@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
   "version": "1",
-  "generated_at": "2026-12-15T05:02:41Z",
+  "generated_at": "2026-12-16T01:08:21Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -19,7 +19,7 @@
       "network": "mainnet",
       "chain_id": 50,
       "stats_source": "wss://stats1.xinfin.network/primus",
-      "nodes_reporting": 484,
+      "nodes_reporting": 485,
       "versions": [
         {
           "version": "v3.0.0-devnet",
@@ -35,7 +35,7 @@
         },
         {
           "version": "v2.7.1-stable",
-          "nodes": 98
+          "nodes": 99
         },
         {
           "version": "v2.7.0-stable",
@@ -77,10 +77,10 @@
         "by_candidate": {},
         "on_latest_release_pct": null
       },
-      "on_latest_release_pct": 21.5,
+      "on_latest_release_pct": 21.6,
       "upgrades": {
-        "head_block": 110386893,
-        "avg_block_time_seconds": 2.061,
+        "head_block": 110415542,
+        "avg_block_time_seconds": 3.008,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
@@ -89,7 +89,7 @@
       "network": "apothem",
       "chain_id": 51,
       "stats_source": "https://api.apothem.network",
-      "nodes_reporting": 357,
+      "nodes_reporting": 356,
       "versions": [
         {
           "version": "v3.0.0-testnet-2-8bea8665",
@@ -97,7 +97,7 @@
         },
         {
           "version": "v3.0.0-testnet-2",
-          "nodes": 340
+          "nodes": 343
         },
         {
           "version": "v3.0.0-devnet",
@@ -109,7 +109,7 @@
         },
         {
           "version": "v2.8.2-testnet",
-          "nodes": 5
+          "nodes": 2
         },
         {
           "version": "v2.7.0-devnet",
@@ -121,10 +121,6 @@
         },
         {
           "version": "v2.6.6-testnet",
-          "nodes": 1
-        },
-        {
-          "version": "v2.4.6-beta1",
           "nodes": 1
         },
         {
@@ -169,7 +165,6 @@
           "0x34f48c6407d9778ba848c0ae01f36d63a58fa791": "v3.0.0-testnet-2",
           "0x36625699d2976d3935fe2e0112935f6bd73cb46a": "v3.0.0-testnet-2",
           "0x3899bc4aaff3958bef29c63966aed3efa01988b7": "v3.0.0-testnet-2",
-          "0x40964fcdd7cd130d6938976b06885d1a914480b4": "v3.0.0-testnet-2",
           "0x45afe257f28f70333d91b2978d7d4d0013d04c48": "v3.0.0-testnet-2",
           "0x489229f15b429632a23dd66909855edf579ae6d8": "v3.0.0-testnet-2",
           "0x4b9355b79e390c28184c8c80d0fc8b6d78278f2d": "v3.0.0-testnet-2",
@@ -216,8 +211,9 @@
           "0xb7ae526e99f58e2d2e9e007557a900de12ca0731": "v3.0.0-testnet-2",
           "0xbdb17fe37b052c333b66732f1c846112b2ba3594": "v3.0.0-testnet-2",
           "0xcd13ed39d35ffdcf3c6d982cfd75883517f392fb": "v3.0.0-testnet-2",
-          "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc": "v3.0.0-testnet-2",
+          "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be": "v3.0.0-testnet-2",
           "0xd4bf8f15de3218f401530403a865843596eab2c8": "v3.0.0-testnet-2",
+          "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68": "v3.0.0-testnet-2",
           "0xd9285aaba32a2b38541de12126d969bd8da90ded": "v3.0.0-testnet-2",
           "0xdb01e60923b16eb6c228cce65ae216dde8855bdb": "v3.0.0-testnet-2",
           "0xdfdea182ed9da5353ecf0304bcb6730464674a78": "v3.0.0-testnet-2",
@@ -243,16 +239,16 @@
         },
         "on_latest_release_pct": 100.0
       },
-      "on_latest_release_pct": 98.0,
+      "on_latest_release_pct": 98.3,
       "upgrades": {
-        "head_block": 86659316,
-        "avg_block_time_seconds": 2.112,
+        "head_block": 86693910,
+        "avg_block_time_seconds": 2.091,
         "upcoming": [
           {
             "fork": "PragueBlock",
             "block": 87633000,
-            "blocks_to_go": 973684,
-            "eta": "2027-01-08T00:16:19.608000Z",
+            "blocks_to_go": 939090,
+            "eta": "2027-01-07T18:35:36.190000Z",
             "in_latest_release": false,
             "note": "Only in development code (master), not yet in a release"
           }
