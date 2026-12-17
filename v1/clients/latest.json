@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
   "version": "1",
-  "generated_at": "2026-12-17T16:32:46Z",
+  "generated_at": "2026-12-17T21:14:12Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -39,7 +39,7 @@
         },
         {
           "version": "v2.7.0-stable",
-          "nodes": 258
+          "nodes": 257
         },
         {
           "version": "v2.7.0-devnet",
@@ -47,7 +47,7 @@
         },
         {
           "version": "v2.6.8-stable",
-          "nodes": 112
+          "nodes": 113
         },
         {
           "version": "v2.4.2-stable",
@@ -79,8 +79,8 @@
       },
       "on_latest_release_pct": 21.9,
       "upgrades": {
-        "head_block": 110466351,
-        "avg_block_time_seconds": 6.05,
+        "head_block": 110472498,
+        "avg_block_time_seconds": 2.982,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
@@ -241,14 +241,14 @@
       },
       "on_latest_release_pct": 98.6,
       "upgrades": {
-        "head_block": 86761553,
-        "avg_block_time_seconds": 2.076,
+        "head_block": 86769750,
+        "avg_block_time_seconds": 2.024,
         "upcoming": [
           {
             "fork": "PragueBlock",
             "block": 87633000,
-            "blocks_to_go": 871447,
-            "eta": "2027-01-07T15:04:47.972000Z",
+            "blocks_to_go": 863250,
+            "eta": "2027-01-07T02:34:28Z",
             "in_latest_release": false,
             "note": "Only in development code (master), not yet in a release"
           }
