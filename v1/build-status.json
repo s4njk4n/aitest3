@@ -1,10 +1,10 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/build-status.v1.json",
-  "last_build_at": "2026-12-17T21:10:49Z",
+  "last_build_at": "2026-12-18T00:35:10Z",
   "steps": {
     "epoch_rewards": {
       "ok": true,
-      "result": "Processed epochs 122989..122994; chain is at epoch 123116",
+      "result": "Processed epochs 122995..123000; chain is at epoch 123120",
       "notes": []
     },
     "validators": {
@@ -21,15 +21,15 @@
     },
     "yield": {
       "ok": true,
-      "result": "Updated (1522.4667 XDC/day per typical node over 13.08 days)",
+      "result": "Updated (1522.6952 XDC/day per typical node over 13.24 days)",
       "notes": []
     },
     "clients": {
       "ok": true,
-      "result": "Updated (mainnet: 485 nodes reporting, 0 upcoming upgrade(s))",
+      "result": "Updated (mainnet: 481 nodes reporting, 0 upcoming upgrade(s))",
       "notes": [
         "Network config at v2.7.1 unavailable: HTTP Error 404: Not Found",
-        "mainnet stats https://stats1.xinfin.network: HTTP Error 404: Not Found",
+        "mainnet stats https://stats1.xinfin.network: HTTP Error 502: Bad Gateway",
         "mainnet stats https://stats.xinfin.network: <urlopen error timed out>"
       ]
     },
@@ -45,7 +45,7 @@
     },
     "events": {
       "ok": true,
-      "result": "14 new event(s), 14 owner feed(s) updated, 14 feed file(s) written",
+      "result": "0 new event(s), 0 owner feed(s) updated",
       "notes": []
     },
     "catalog": {
