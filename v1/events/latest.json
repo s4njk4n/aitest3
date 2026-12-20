@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/events.v1.json",
   "version": "1",
-  "generated_at": "2026-12-20T13:16:09Z",
+  "generated_at": "2026-12-20T18:21:45Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -9,6 +9,28 @@
   "license": "CC-BY-4.0",
   "note": "Most recent first. Each change is reported once, when this feed first sees it (checked hourly). Atom feed of everything: feed.xml. One owner's Mainnet events: owners/<owner address, lowercase 0x>.xml.",
   "events": [
+    {
+      "time": "2026-12-20T18:21:45Z",
+      "type": "status_slashed",
+      "severity": "critical",
+      "network": "apothem",
+      "title": "xdcebaa…90f6: MASTERNODE → SLASHED",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xebaaecc0d4c9cb79cf0ece78b1da00e668b190f6",
+      "owner": "0x6fe4457b7225c5c9c106be8b685d5ab870be84f6",
+      "id": "478a30323e241329"
+    },
+    {
+      "time": "2026-12-20T18:21:45Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "apothem",
+      "title": "xdcd99f…80f5: STANDBY → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xd99fca36b3a2b0a0ef42ec9ee48bbe0ef41880f5",
+      "owner": "0x49a6cb61f6ec2f478d1f64a800d90e94e937bbcc",
+      "id": "9e3d7a2cf7a7b07d"
+    },
     {
       "time": "2026-12-20T13:16:09Z",
       "type": "status_slashed",
@@ -3286,28 +3308,6 @@
       "candidate": "0x81ac7b84abc4ee6e8e021963b113ee8cd2a7732d",
       "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
       "id": "effda4543a541f42"
-    },
-    {
-      "time": "2026-11-27T08:20:14Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdc5b2a…6e1c: STANDBY → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0x5b2a8c945cf13c2496cf176e5d303ca4ba636e1c",
-      "owner": "0x819286411b65fd229e73245af45fbc8b44ad9a21",
-      "id": "05ccd0ee2987502f"
-    },
-    {
-      "time": "2026-11-27T08:20:14Z",
-      "type": "candidate_added",
-      "severity": "info",
-      "network": "apothem",
-      "title": "New candidate xdc0a39…9b69",
-      "detail": "Proposed with 10000000.0 XDC staked; status MASTERNODE.",
-      "candidate": "0x0a39d350e55344a01814212fa941823734609b69",
-      "owner": "0x23a8cdbc485e134b9b28970cbef9973ca6b45746",
-      "id": "8fcf6d7ea47502b2"
     }
   ]
 }
