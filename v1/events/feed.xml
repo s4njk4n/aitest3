@@ -4,8 +4,36 @@
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/v1/events/feed.xml" rel="self"/>
   <link href="https://xdcoutpost.xyz/XDC_Open_Data/"/>
   <id>https://xdcoutpost.xyz/XDC_Open_Data/v1/events/</id>
-  <updated>2026-12-20T00:55:35Z</updated>
+  <updated>2026-12-20T06:17:30Z</updated>
   <author><name>XDC Outpost</name></author>
+  <entry>
+    <title>[warning] xdcd1ea…a9be: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:98f2b29c68ab4a8a</id>
+    <updated>2026-12-20T06:17:30Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[info] xdcd6f1…aa68: SLASHED → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:8fc574833e17cf4a</id>
+    <updated>2026-12-20T06:17:30Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on apothem.</content>
+  </entry>
+  <entry>
+    <title>[warning] xdc72fb…d5fd: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:3753a273fbe17cbe</id>
+    <updated>2026-12-20T06:17:30Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on mainnet.</content>
+  </entry>
+  <entry>
+    <title>[info] xdc9200…b99f: SLASHED → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:6cff583be06e57f9</id>
+    <updated>2026-12-20T06:17:30Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on mainnet.</content>
+  </entry>
   <entry>
     <title>[critical] xdcd6f1…aa68: MASTERNODE → SLASHED</title>
     <id>urn:xdc-open-data:event:6adc7ee6b16e6d4e</id>
@@ -327,33 +355,5 @@
     <updated>2026-12-18T06:34:42Z</updated>
     <category term="candidate_added"/>
     <content type="text">Proposed with 10000000.0 XDC staked; status STANDBY.</content>
-  </entry>
-  <entry>
-    <title>[info] xdc39ee…6594: STANDBY → MASTERNODE</title>
-    <id>urn:xdc-open-data:event:8a98a3333a53f760</id>
-    <updated>2026-12-18T06:34:42Z</updated>
-    <category term="status_masternode"/>
-    <content type="text">Status changed at the current epoch switch on mainnet.</content>
-  </entry>
-  <entry>
-    <title>[warning] xdca43a…e617 is no longer a candidate</title>
-    <id>urn:xdc-open-data:event:f721636aa15e6ce6</id>
-    <updated>2026-12-17T21:14:12Z</updated>
-    <category term="candidate_removed"/>
-    <content type="text">It was MASTERNODE; it has resigned or its stake was withdrawn.</content>
-  </entry>
-  <entry>
-    <title>[critical] xdc44d2…9505: MASTERNODE → SLASHED</title>
-    <id>urn:xdc-open-data:event:9369527e68f76b13</id>
-    <updated>2026-12-17T21:14:12Z</updated>
-    <category term="status_slashed"/>
-    <content type="text">Status changed at the current epoch switch on mainnet.</content>
-  </entry>
-  <entry>
-    <title>[warning] xdce494…a8a7: MASTERNODE → STANDBY</title>
-    <id>urn:xdc-open-data:event:a48fc69b29108a3a</id>
-    <updated>2026-12-17T21:14:12Z</updated>
-    <category term="status_standby"/>
-    <content type="text">Status changed at the current epoch switch on mainnet.</content>
   </entry>
 </feed>
