@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/events.v1.json",
   "version": "1",
-  "generated_at": "2026-12-21T08:51:12Z",
+  "generated_at": "2026-12-21T18:55:42Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -9,6 +9,50 @@
   "license": "CC-BY-4.0",
   "note": "Most recent first. Each change is reported once, when this feed first sees it (checked hourly). Atom feed of everything: feed.xml. One owner's Mainnet events: owners/<owner address, lowercase 0x>.xml.",
   "events": [
+    {
+      "time": "2026-12-21T18:55:42Z",
+      "type": "owner_recovered",
+      "severity": "info",
+      "network": "mainnet",
+      "title": "Owner xdc3740…00f6 is back to the typical reward",
+      "detail": "Epoch 123101: 41.821561 XDC.",
+      "owner": "0x37404e4d0f8b3f5b06c9004e2cf6170ae00700f6",
+      "epoch": 123101,
+      "id": "675fd7711b7cf21e"
+    },
+    {
+      "time": "2026-12-21T18:55:42Z",
+      "type": "owner_unpaid",
+      "severity": "critical",
+      "network": "mainnet",
+      "title": "Owner xdc3740…00f6 received no reward",
+      "detail": "Epoch 123097 (for epoch 123095): 0 XDC across 1 masternode(s).",
+      "owner": "0x37404e4d0f8b3f5b06c9004e2cf6170ae00700f6",
+      "epoch": 123097,
+      "id": "8a1ee66b1e4408e4"
+    },
+    {
+      "time": "2026-12-21T18:55:42Z",
+      "type": "status_slashed",
+      "severity": "critical",
+      "network": "apothem",
+      "title": "xdcebaa…90f6: MASTERNODE → SLASHED",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xebaaecc0d4c9cb79cf0ece78b1da00e668b190f6",
+      "owner": "0x6fe4457b7225c5c9c106be8b685d5ab870be84f6",
+      "id": "c50cadefb5dfd1cc"
+    },
+    {
+      "time": "2026-12-21T18:55:42Z",
+      "type": "status_masternode",
+      "severity": "info",
+      "network": "apothem",
+      "title": "xdcd03d…83fc: SLASHED → MASTERNODE",
+      "detail": "Status changed at the current epoch switch on apothem.",
+      "candidate": "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "id": "4eea08fe3b6a7e60"
+    },
     {
       "time": "2026-12-21T08:51:12Z",
       "type": "owner_below_typical",
@@ -3264,50 +3308,6 @@
       "candidate": "0x4e2a9a02c17bd9d860b9c81cdc4a2208dc559012",
       "owner": "0xcfeea12dabb6739bbce7c616403bc8e891bf930f",
       "id": "23e8322c5f21b8d0"
-    },
-    {
-      "time": "2026-11-28T10:21:03Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "mainnet",
-      "title": "xdcd5bb…41e4: STANDBY → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on mainnet.",
-      "candidate": "0xd5bb37763625bc16f2ad0791d87e2726004241e4",
-      "owner": "0x1442fee459ed2aa40e645045ccba3e84f12f2211",
-      "id": "dfe6fc8bd149cca5"
-    },
-    {
-      "time": "2026-11-28T01:58:51Z",
-      "type": "status_slashed",
-      "severity": "critical",
-      "network": "apothem",
-      "title": "xdcebaa…90f6: MASTERNODE → SLASHED",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0xebaaecc0d4c9cb79cf0ece78b1da00e668b190f6",
-      "owner": "0x6fe4457b7225c5c9c106be8b685d5ab870be84f6",
-      "id": "5d3debe30ebc42f2"
-    },
-    {
-      "time": "2026-11-28T01:58:51Z",
-      "type": "status_slashed",
-      "severity": "critical",
-      "network": "apothem",
-      "title": "xdcb5e5…76f4: MASTERNODE → SLASHED",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0xb5e5acab644dcbdf64103af723be8d62ccec76f4",
-      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
-      "id": "efc88445f31fc4d8"
-    },
-    {
-      "time": "2026-11-28T01:58:51Z",
-      "type": "status_masternode",
-      "severity": "info",
-      "network": "apothem",
-      "title": "xdcff2b…41c0: STANDBY → MASTERNODE",
-      "detail": "Status changed at the current epoch switch on apothem.",
-      "candidate": "0xff2bdd428f765cc5592eec019cb7ffff886e41c0",
-      "owner": "0x5417acc5fe0693b5e73565f5ea6647eb176e7258",
-      "id": "8822e9e81c79c1cc"
     }
   ]
 }
