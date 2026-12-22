@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/epoch-rewards.v1.json",
   "version": "1",
-  "generated_at": "2026-12-22T16:42:25Z",
+  "generated_at": "2026-12-22T21:56:13Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -9,14 +9,14 @@
   "license": "CC-BY-4.0",
   "network": "mainnet",
   "chain_id": 50,
-  "paid_in_epoch": 123120,
-  "rewarded_epoch": 123118,
-  "paid_at_block": 110475777,
-  "paid_at_block_hash": "0x0eddf7c29673350a5122160c34da46e77a92a39370379972284ae1e4ddab6956",
-  "paid_at_time": "2026-12-17T23:51:12Z",
+  "paid_in_epoch": 123126,
+  "rewarded_epoch": 123124,
+  "paid_at_block": 110481079,
+  "paid_at_block_hash": "0xb3f79a05b1c1f75e382f80c392b18219ccfcf99a82f2533f28d0d66593e7590b",
+  "paid_at_time": "2026-12-18T04:38:21Z",
   "method": "reward_files",
   "method_note": "Exact protocol figures from eth_getRewardByHash.",
-  "data_from": "https://erpc.xinfin.network",
+  "data_from": "https://rpc.plugin.global/xdcmainnet",
   "internal_transfers": {
     "method": "not_needed_exact_figures",
     "contract_txs_unchecked": 0,
@@ -31,32 +31,32 @@
   "typical_node_reward": {
     "reward_wei": "41679530719357826466",
     "reward_xdc": 41.679531,
-    "from_single_node_owners": 44,
+    "from_single_node_owners": 45,
     "note": "Median reward of owners running exactly one masternode: what one fully working node earned this epoch. Each node's share depends on how many signing transactions it sent."
   },
   "totals": {
     "masternodes_eligible": 108,
-    "owners": 51,
-    "owners_paid": 51,
+    "owners": 52,
+    "owners_paid": 52,
     "owners_unverified": 0,
     "owners_with_several_nodes": 7,
-    "owner_rewards_wei": "4499999999999999997444",
+    "owner_rewards_wei": "4499999999999999997445",
     "owner_rewards_xdc": 4500.0,
     "implied_all_rewards_xdc": 5000.0,
     "owners_below_typical": 0,
-    "shortfall_nodes": 0.04
+    "shortfall_nodes": 0.03
   },
   "owners": [
     {
       "owner": "0x7c7a907182fd3bceabf71b5885d3c5d482e24e51",
-      "reward_wei": "1041293609138623031208",
-      "reward_xdc": 1041.293609,
-      "node_count": 25,
-      "expected_wei": "1041988267983945661650",
-      "expected_xdc": 1041.988268,
-      "vs_typical": 0.9993,
-      "shortfall_xdc": 0.694659,
-      "shortfall_nodes": 0.02,
+      "reward_wei": "1000308737264587835184",
+      "reward_xdc": 1000.308737,
+      "node_count": 24,
+      "expected_wei": "1000308737264587835184",
+      "expected_xdc": 1000.308737,
+      "vs_typical": 1.0,
+      "shortfall_xdc": 0.0,
+      "shortfall_nodes": 0.0,
       "below_typical": false,
       "nodes": [
         {
@@ -150,12 +150,6 @@
           "reward_xdc": 41.679531
         },
         {
-          "candidate": "0x4288545139bb238d1671b96e8f8016b0b3793ad4",
-          "reward_wei": "40984871874035196024",
-          "basis": "exact",
-          "reward_xdc": 40.984872
-        },
-        {
           "candidate": "0x6f356f6a7ff84c46f59fee691a2a161494871eec",
           "reward_wei": "41679530719357826466",
           "basis": "exact",
@@ -213,14 +207,14 @@
     },
     {
       "owner": "0x8fda661df251b4c3b4e1e832d426c6f889878529",
-      "reward_wei": "666177832664402593014",
-      "reward_xdc": 666.177833,
+      "reward_wei": "666872491509725223456",
+      "reward_xdc": 666.872492,
       "node_count": 16,
       "expected_wei": "666872491509725223456",
       "expected_xdc": 666.872492,
-      "vs_typical": 0.999,
-      "shortfall_xdc": 0.694659,
-      "shortfall_nodes": 0.02,
+      "vs_typical": 1.0,
+      "shortfall_xdc": 0.0,
+      "shortfall_nodes": 0.0,
       "below_typical": false,
       "nodes": [
         {
@@ -267,9 +261,9 @@
         },
         {
           "candidate": "0xe45141d1688e287723f4c21185429c02eb9b6d85",
-          "reward_wei": "40984871874035196024",
+          "reward_wei": "41679530719357826466",
           "basis": "exact",
-          "reward_xdc": 40.984872
+          "reward_xdc": 41.679531
         },
         {
           "candidate": "0xef7ce03b7fdea2d0bf2ad6e0a1e9b0f2ed547447",
@@ -323,14 +317,14 @@
     },
     {
       "owner": "0x2af5ab4d36743a43d37752a41ecc778a6e5429cb",
-      "reward_wei": "625192960790367396990",
-      "reward_xdc": 625.192961,
+      "reward_wei": "623803643099722136107",
+      "reward_xdc": 623.803643,
       "node_count": 15,
       "expected_wei": "625192960790367396990",
       "expected_xdc": 625.192961,
-      "vs_typical": 1.0,
-      "shortfall_xdc": 0.0,
-      "shortfall_nodes": 0.0,
+      "vs_typical": 0.9978,
+      "shortfall_xdc": 1.389318,
+      "shortfall_nodes": 0.03,
       "below_typical": false,
       "nodes": [
         {
@@ -341,9 +335,9 @@
         },
         {
           "candidate": "0x21396ca79a433a20b5904c9a77aa9a4f110ef80e",
-          "reward_wei": "41679530719357826466",
+          "reward_wei": "40290213028712565583",
           "basis": "exact",
-          "reward_xdc": 41.679531
+          "reward_xdc": 40.290213
         },
         {
           "candidate": "0x2edd3a45eaa753d1a40897730e1b89cbc9619f06",
@@ -743,6 +737,26 @@
       "nodes": [
         {
           "candidate": "0x5ccd696142579395534fca84d471a403cb06b89e",
+          "reward_wei": "41679530719357826466",
+          "basis": "exact",
+          "reward_xdc": 41.679531
+        }
+      ]
+    },
+    {
+      "owner": "0x32da5dddcca4d798969eaa56ca8f666b44a8ef4e",
+      "reward_wei": "41679530719357826466",
+      "reward_xdc": 41.679531,
+      "node_count": 1,
+      "expected_wei": "41679530719357826466",
+      "expected_xdc": 41.679531,
+      "vs_typical": 1.0,
+      "shortfall_xdc": 0.0,
+      "shortfall_nodes": 0.0,
+      "below_typical": false,
+      "nodes": [
+        {
+          "candidate": "0x39ee018a85e4469a1b335efe014067e315bd6594",
           "reward_wei": "41679530719357826466",
           "basis": "exact",
           "reward_xdc": 41.679531
@@ -1412,6 +1426,7 @@
   ],
   "masternodes_without_owner": [],
   "slashed_in_rewarded_epoch": [
+    "0x4288545139bb238d1671b96e8f8016b0b3793ad4",
     "0x44d21022e104d605235c863cf86c96045fad9505",
     "0x3dd28884ec3ea0904f0f6697c31b7d273a899480",
     "0x70916660766043c23443479658008eeedad8cb94",
