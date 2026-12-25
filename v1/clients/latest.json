@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
   "version": "1",
-  "generated_at": "2026-12-25T13:38:32Z",
+  "generated_at": "2026-12-25T19:48:40Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -19,7 +19,7 @@
       "network": "mainnet",
       "chain_id": 50,
       "stats_source": "wss://stats1.xinfin.network/primus",
-      "nodes_reporting": 482,
+      "nodes_reporting": 481,
       "versions": [
         {
           "version": "v3.0.0-devnet",
@@ -47,7 +47,7 @@
         },
         {
           "version": "v2.6.8-stable",
-          "nodes": 112
+          "nodes": 111
         },
         {
           "version": "v2.4.2-stable",
@@ -73,10 +73,10 @@
         "by_candidate": {},
         "on_latest_release_pct": null
       },
-      "on_latest_release_pct": 22.8,
+      "on_latest_release_pct": 22.9,
       "upgrades": {
-        "head_block": 110734404,
-        "avg_block_time_seconds": 2.355,
+        "head_block": 110741353,
+        "avg_block_time_seconds": 2.766,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
