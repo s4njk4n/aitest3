@@ -1,7 +1,7 @@
 {
   "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
   "version": "1",
-  "generated_at": "2027-01-02T03:26:20Z",
+  "generated_at": "2027-01-02T11:25:57Z",
   "update_interval_seconds": 3600,
   "stale_after_seconds": 10800,
   "source": "XDC Outpost (xdcoutpost.xyz)",
@@ -35,11 +35,11 @@
         },
         {
           "version": "v2.7.1-stable",
-          "nodes": 110
+          "nodes": 107
         },
         {
           "version": "v2.7.0-stable",
-          "nodes": 243
+          "nodes": 246
         },
         {
           "version": "v2.7.0-devnet",
@@ -47,11 +47,7 @@
         },
         {
           "version": "v2.6.8-stable",
-          "nodes": 105
-        },
-        {
-          "version": "v2.4.2-stable",
-          "nodes": 1
+          "nodes": 106
         },
         {
           "version": "v2.4.0-stable",
@@ -73,10 +69,10 @@
         "by_candidate": {},
         "on_latest_release_pct": null
       },
-      "on_latest_release_pct": 24.6,
+      "on_latest_release_pct": 23.9,
       "upgrades": {
-        "head_block": 110961471,
-        "avg_block_time_seconds": 2.837,
+        "head_block": 110974021,
+        "avg_block_time_seconds": 2.269,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
@@ -203,6 +199,7 @@
           "0x94a1e02cc29a10059bfa6315e28bcab0ec588c48": "v3.0.0-testnet-3-audit",
           "0x95474cf53ce6b5a23bfee34261fdb475f993994a": "v3.0.0-testnet-3-audit",
           "0x954776d6de5d492644f927335924b2e899b18379": "v3.0.0-testnet-3-audit",
+          "0x98aef2ef032a0d09e1d62bff15d353d4e7faa810": "v3.0.0-testnet-3-audit",
           "0x9a1dbc86c0fb006926781eaf3fb655005323e832": "v3.0.0-testnet-3-audit",
           "0x9b0e0dcef19291482c355f53e6548ac4f161b2e0": "v3.0.0-testnet-3-audit",
           "0x9e64fc1221b06f1f43411e4134fd523e963dbe62": "v3.0.0-testnet-3-audit",
@@ -228,15 +225,14 @@
           "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be": "v3.0.0-testnet-3-audit",
           "0xd3fb5861ba8d9b7936f953ced7380e6874f6f047": "v3.0.0-testnet-3-audit",
           "0xd46e9b679b44fcb5134cddc41646eaa2a8f6428e": "v3.0.0-testnet-3-audit",
+          "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68": "v3.0.0-testnet-3-audit",
           "0xd8f04c821159b3a8ff6dbc9cb6cfc6f7a5dbc637": "v3.0.0-testnet-3-audit",
           "0xd9285aaba32a2b38541de12126d969bd8da90ded": "v3.0.0-testnet-3-audit",
           "0xd96c766ff2ad76cfbd22de94be9184c9c87a27e1": "v3.0.0-testnet-3-audit",
-          "0xd99fca36b3a2b0a0ef42ec9ee48bbe0ef41880f5": "v3.0.0-testnet-3-audit",
           "0xdb01e60923b16eb6c228cce65ae216dde8855bdb": "v3.0.0-testnet-3-audit",
           "0xdc14aa35fab56b0e0dfb607c07b28d3a916253b2": "v3.0.0-testnet-3-audit",
           "0xe1eab5deb83423cd5eda06f6001539a4a6fce698": "v3.0.0-testnet-3-audit",
           "0xe33b0306b5fe85e2ba6faa8746442c9f6016edd0": "v3.0.0-testnet-3-audit",
-          "0xe659009bf3d9c7e262546631baca982cc7885c2b": "v3.0.0-testnet-3-audit",
           "0xeae878c4ee2bfe1f9b3583f30fb2e48c85de3969": "v3.0.0-testnet-3-audit",
           "0xecb2c07451c654722647da09884bc95aa436fede": "v3.0.0-testnet-3-audit",
           "0xeec3063e4a6f23ccd993042f6a8ba054f3143288": "v3.0.0-testnet-3-audit",
@@ -249,8 +245,8 @@
       },
       "on_latest_release_pct": 98.5,
       "upgrades": {
-        "head_block": 87406430,
-        "avg_block_time_seconds": 2.018,
+        "head_block": 87420544,
+        "avg_block_time_seconds": 2.004,
         "upcoming": [],
         "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
       }
