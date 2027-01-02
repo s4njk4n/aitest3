@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>XDC Open Data: events for owner xdc073e…2332</title>
+  <subtitle>Status changes, signing gaps and reward problems for the masternodes of 0x073e37b3599eeddbed0a45265cd847a20f602332 (xdc form: xdc073e37b3599eeddbed0a45265cd847a20f602332). Information only.</subtitle>
+  <link href="https://xdcoutpost.xyz/XDC_Open_Data/v1/events/owners/0x073e37b3599eeddbed0a45265cd847a20f602332.xml" rel="self"/>
+  <link href="https://xdcoutpost.xyz/XDC_Open_Data/"/>
+  <id>https://xdcoutpost.xyz/XDC_Open_Data/v1/events/owners/0x073e37b3599eeddbed0a45265cd847a20f602332.xml</id>
+  <updated>2026-12-11T20:49:26Z</updated>
+  <author><name>XDC Outpost</name></author>
+  <entry>
+    <title>[info] Owner xdc073e…2332 is back to the typical reward</title>
+    <id>urn:xdc-open-data:event:0291230dfc71c267</id>
+    <updated>2026-12-11T20:49:26Z</updated>
+    <category term="owner_recovered"/>
+    <content type="text">Epoch 122714: 41.73216 XDC.</content>
+  </entry>
+  <entry>
+    <title>[warning] Owner xdc073e…2332 earned 76 % of typical</title>
+    <id>urn:xdc-open-data:event:6d2ed00109651d67</id>
+    <updated>2026-12-11T20:49:26Z</updated>
+    <category term="owner_below_typical"/>
+    <content type="text">Epoch 122713: 32.305433 XDC vs 42.584435 expected for 1 node(s); about 0.24 node(s)' worth missing.</content>
+  </entry>
+  <entry>
+    <title>[info] xdc241f…7c05: STANDBY → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:144d5a7b212c0e70</id>
+    <updated>2026-11-18T02:55:38Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on mainnet.</content>
+  </entry>
+  <entry>
+    <title>[warning] xdc241f…7c05: MASTERNODE → STANDBY</title>
+    <id>urn:xdc-open-data:event:0ba09376a1f4d029</id>
+    <updated>2026-11-17T11:47:07Z</updated>
+    <category term="status_standby"/>
+    <content type="text">Status changed at the current epoch switch on mainnet.</content>
+  </entry>
+</feed>

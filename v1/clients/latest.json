@@ -1,0 +1,259 @@
+{
+  "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/clients.v1.json",
+  "version": "1",
+  "generated_at": "2027-01-02T03:26:20Z",
+  "update_interval_seconds": 3600,
+  "stale_after_seconds": 10800,
+  "source": "XDC Outpost (xdcoutpost.xyz)",
+  "docs": "https://xdcoutpost.xyz/XDC_Open_Data/",
+  "license": "CC-BY-4.0",
+  "latest_release": {
+    "tag": "v2.7.1",
+    "name": "v2.7.1",
+    "published_at": "2026-06-04T12:58:08Z",
+    "url": "https://github.com/XinFinOrg/XDPoSChain/releases/tag/v2.7.1"
+  },
+  "note": "Versions are what nodes report to the public XinFin stats server (only nodes that report are counted). Masternode versions are matched by coinbase address. No node names, IPs or locations are published. Upcoming upgrades are read from the network config in the client source code; an upgrade that is only in master may change before release.",
+  "networks": [
+    {
+      "network": "mainnet",
+      "chain_id": 50,
+      "stats_source": "wss://stats1.xinfin.network/primus",
+      "nodes_reporting": 472,
+      "versions": [
+        {
+          "version": "v3.0.0-devnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.9.0-devnet",
+          "nodes": 2
+        },
+        {
+          "version": "v2.8.2-testnet",
+          "nodes": 3
+        },
+        {
+          "version": "v2.7.1-stable",
+          "nodes": 110
+        },
+        {
+          "version": "v2.7.0-stable",
+          "nodes": 243
+        },
+        {
+          "version": "v2.7.0-devnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.6.8-stable",
+          "nodes": 105
+        },
+        {
+          "version": "v2.4.2-stable",
+          "nodes": 1
+        },
+        {
+          "version": "v2.4.0-stable",
+          "nodes": 1
+        },
+        {
+          "version": "v2.2.4-stable",
+          "nodes": 4
+        },
+        {
+          "version": "v1.4.6-stable",
+          "nodes": 1
+        }
+      ],
+      "masternodes": {
+        "total": 108,
+        "reporting": 0,
+        "versions": [],
+        "by_candidate": {},
+        "on_latest_release_pct": null
+      },
+      "on_latest_release_pct": 24.6,
+      "upgrades": {
+        "head_block": 110961471,
+        "avg_block_time_seconds": 2.837,
+        "upcoming": [],
+        "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
+      }
+    },
+    {
+      "network": "apothem",
+      "chain_id": 51,
+      "stats_source": "https://api.apothem.network",
+      "nodes_reporting": 344,
+      "versions": [
+        {
+          "version": "v3.0.0-testnet-3-c320c211",
+          "nodes": 2
+        },
+        {
+          "version": "v3.0.0-testnet-3-audit",
+          "nodes": 322
+        },
+        {
+          "version": "v3.0.0-testnet-3",
+          "nodes": 3
+        },
+        {
+          "version": "v3.0.0-testnet-2",
+          "nodes": 9
+        },
+        {
+          "version": "v3.0.0-devnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.9.0-devnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.8.2-testnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.7.0-devnet",
+          "nodes": 2
+        },
+        {
+          "version": "v2.6.7-testnet",
+          "nodes": 1
+        },
+        {
+          "version": "v2.6.6-testnet",
+          "nodes": 1
+        },
+        {
+          "version": "v1.17.9-stable",
+          "nodes": 1
+        }
+      ],
+      "masternodes": {
+        "total": 108,
+        "reporting": 98,
+        "versions": [
+          {
+            "version": "v3.0.0-testnet-3-audit",
+            "masternodes": 97
+          },
+          {
+            "version": "v3.0.0-testnet-3",
+            "masternodes": 1
+          }
+        ],
+        "by_candidate": {
+          "0x002a22a9b9d97e7e29fda5920dc16d767af1ec88": "v3.0.0-testnet-3-audit",
+          "0x05a18817360bab4a2fab4958ab43beea66985828": "v3.0.0-testnet-3-audit",
+          "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155": "v3.0.0-testnet-3-audit",
+          "0x0dc32713f06f5dc52e152f0fbdfe01b490ff1642": "v3.0.0-testnet-3-audit",
+          "0x0dec2e92003ef390b4049d0e89b5ec2dd50b3342": "v3.0.0-testnet-3-audit",
+          "0x0eb4d381d8c54ec7f1fe975a772174c2fcf082fc": "v3.0.0-testnet-3-audit",
+          "0x0f6c2b7e727bbc08794c2f51d9713745793f4611": "v3.0.0-testnet-3-audit",
+          "0x10913198756f00f265805f0c6c5a92faf0a086a3": "v3.0.0-testnet-3-audit",
+          "0x1551a4cf018dfd5f29946826bbd82879ef1c7c91": "v3.0.0-testnet-3-audit",
+          "0x1a1b58d133effb6ba1631da7297d8cd58f65fa73": "v3.0.0-testnet-3-audit",
+          "0x1a859af2f83516a257e8ac751830cd60a29214c0": "v3.0.0-testnet-3-audit",
+          "0x1d9d02531540cd9ff3f6fc9cf1a77c1386c19667": "v3.0.0-testnet-3-audit",
+          "0x1ddf83310f7bc9ebc9ec13ff07fa72a5d0c6b70d": "v3.0.0-testnet-3-audit",
+          "0x1eb06f579b5dc0cb1b29917ef3f2ba0e3a7b1e1c": "v3.0.0-testnet-3-audit",
+          "0x200b341eee34aaab68910b740f9429edd65112f5": "v3.0.0-testnet-3-audit",
+          "0x27ab1f8316103956b8524d845d6e0c0ca4ea9752": "v3.0.0-testnet-3-audit",
+          "0x29ab85cbba0cf5f8de262e962261b260d47d5422": "v3.0.0-testnet-3-audit",
+          "0x29ac90052996b94d4a17b015d5eeafea21fe6928": "v3.0.0-testnet-3-audit",
+          "0x2b945ff6fc4a211c98af7a827061a9fadba777a5": "v3.0.0-testnet-3-audit",
+          "0x2d4448421330d9052ca6d2606e1c4139f1a39ccf": "v3.0.0-testnet-3-audit",
+          "0x30d0b4177dbce851e31a3aff87512a49ef6425ae": "v3.0.0-testnet-3-audit",
+          "0x3176fd7a840920d3b2869a46fed4231e4e4d4103": "v3.0.0-testnet-3-audit",
+          "0x32fb028453207699d7c15bb66377bcf9b29fb0fc": "v3.0.0-testnet-3-audit",
+          "0x33fb554db5a905e3faa77c2e88c55cd497a30998": "v3.0.0-testnet-3-audit",
+          "0x359585fa01ee6fe6cec54b058b077706af422e96": "v3.0.0-testnet-3-audit",
+          "0x3899bc4aaff3958bef29c63966aed3efa01988b7": "v3.0.0-testnet-3-audit",
+          "0x3db09cc668d0e4fa3c67335618c8d677610aecb1": "v3.0.0-testnet-3-audit",
+          "0x4107de7108e37bd2849e1c0926e9e47a0e9aecc5": "v3.0.0-testnet-3-audit",
+          "0x415bbe96849eab7a7a914ac97f13032d7cc70c6a": "v3.0.0-testnet-3-audit",
+          "0x4353e6708296a3f21c8652a4547565f382baff53": "v3.0.0-testnet-3-audit",
+          "0x47963d7b79447ebca9d340bd40e5ebbd472f133a": "v3.0.0-testnet-3-audit",
+          "0x4a6e08ccebb767792cad583c34ff6e4f9103c930": "v3.0.0-testnet-3-audit",
+          "0x4a7c23a8cedfa42a828d4887378c921ffeaf739a": "v3.0.0-testnet-3-audit",
+          "0x5202768c4ddaa3e00b840b59fd807a85dd6924aa": "v3.0.0-testnet-3-audit",
+          "0x536483bf8fb819f7768de179aadab33ea3fd6159": "v3.0.0-testnet-3",
+          "0x59ebbff1abd4c9307b745b23bdd73e4fbffd64e9": "v3.0.0-testnet-3-audit",
+          "0x5df57b8cca482d69d5274e38231dcec7da2781d0": "v3.0.0-testnet-3-audit",
+          "0x5e7c7a2b3dac898a0060708544f4f087f84cafbe": "v3.0.0-testnet-3-audit",
+          "0x69c3179d6c912b51420d752ced7d1bbfababba41": "v3.0.0-testnet-3-audit",
+          "0x6fc272ab476844576e8a088d19d9820366e56bc6": "v3.0.0-testnet-3-audit",
+          "0x70529f14902abeb6b66f427b2e5123197870b0b0": "v3.0.0-testnet-3-audit",
+          "0x7769925b1f36ee9af742b46f4f74c21c87fa3a02": "v3.0.0-testnet-3-audit",
+          "0x7935aa34f807431952d9ad486d05e34a1081e4a9": "v3.0.0-testnet-3-audit",
+          "0x7a8ef0452bbf25aa10441968cdf80071fcfb688b": "v3.0.0-testnet-3-audit",
+          "0x7cd73b4c37750cc3aaa80168207bf62b80119131": "v3.0.0-testnet-3-audit",
+          "0x7d9779581e47bd617586bee50a93bf7d46127246": "v3.0.0-testnet-3-audit",
+          "0x7db3cf548c042eb8a913f41080ab775f05c7e87f": "v3.0.0-testnet-3-audit",
+          "0x7fcfe7175267a440271217f7fb8be16e32561e8e": "v3.0.0-testnet-3-audit",
+          "0x80cdd2ec1439869a1f5e9e8ccb281fb05f25a215": "v3.0.0-testnet-3-audit",
+          "0x8767e56fe79aff44d1edcfd7dbaed1b1499c7b3d": "v3.0.0-testnet-3-audit",
+          "0x88870d9c50d7ebb3b0bb452ff3e8d21b60da5bc6": "v3.0.0-testnet-3-audit",
+          "0x8e19002e28349f1b4e07e6a32c355abbf5e6cf24": "v3.0.0-testnet-3-audit",
+          "0x8ebf815f19ac038245ff81ad5d9ddfe5dc040369": "v3.0.0-testnet-3-audit",
+          "0x8f6dbc6785a3aea38a70379d1af4adbe209b349b": "v3.0.0-testnet-3-audit",
+          "0x94a1e02cc29a10059bfa6315e28bcab0ec588c48": "v3.0.0-testnet-3-audit",
+          "0x95474cf53ce6b5a23bfee34261fdb475f993994a": "v3.0.0-testnet-3-audit",
+          "0x954776d6de5d492644f927335924b2e899b18379": "v3.0.0-testnet-3-audit",
+          "0x9a1dbc86c0fb006926781eaf3fb655005323e832": "v3.0.0-testnet-3-audit",
+          "0x9b0e0dcef19291482c355f53e6548ac4f161b2e0": "v3.0.0-testnet-3-audit",
+          "0x9e64fc1221b06f1f43411e4134fd523e963dbe62": "v3.0.0-testnet-3-audit",
+          "0xa4833ca46e31a289828cb0c909a3d3ea5fca671e": "v3.0.0-testnet-3-audit",
+          "0xa832172da8b5280f64a0d12810f3e56377a2abca": "v3.0.0-testnet-3-audit",
+          "0xa84d39c37f2076e0153ac04ba81d8575929ab719": "v3.0.0-testnet-3-audit",
+          "0xa9a0a11eeffab363db6fcca003f50419288f58d1": "v3.0.0-testnet-3-audit",
+          "0xad0ea9d0265c60ef4046c9a0f900e0527077c984": "v3.0.0-testnet-3-audit",
+          "0xae7a8190e81e2ba193dcce0d807bbeb51cbfe62a": "v3.0.0-testnet-3-audit",
+          "0xaef87067730719cf82fc09fc61d202c6cc9b2d27": "v3.0.0-testnet-3-audit",
+          "0xb1d6b18ca16dc2b683c8dba295c7288bb54a9ee2": "v3.0.0-testnet-3-audit",
+          "0xb1f8a4f0388534102f03b185b258a5095b6db800": "v3.0.0-testnet-3-audit",
+          "0xb3f385f184b546a10c95785e2a6a1fac33b06396": "v3.0.0-testnet-3-audit",
+          "0xb4cbbf49169181a0abad3b010f4d66a7e1f8027a": "v3.0.0-testnet-3-audit",
+          "0xb52012a854a190b4a53b5e5122144ffad4b8a926": "v3.0.0-testnet-3-audit",
+          "0xb56b3c1366978824b32ed2587deaee4d7c1d61a8": "v3.0.0-testnet-3-audit",
+          "0xb5f431d98dacb729f690a53ceecc0985846a04b7": "v3.0.0-testnet-3-audit",
+          "0xb7ae526e99f58e2d2e9e007557a900de12ca0731": "v3.0.0-testnet-3-audit",
+          "0xb9427630e12056f377c03c735f17169bd06f5756": "v3.0.0-testnet-3-audit",
+          "0xbd5daf5aab4a453cd1ae8046c8a456d79416546e": "v3.0.0-testnet-3-audit",
+          "0xcd13ed39d35ffdcf3c6d982cfd75883517f392fb": "v3.0.0-testnet-3-audit",
+          "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc": "v3.0.0-testnet-3-audit",
+          "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be": "v3.0.0-testnet-3-audit",
+          "0xd3fb5861ba8d9b7936f953ced7380e6874f6f047": "v3.0.0-testnet-3-audit",
+          "0xd46e9b679b44fcb5134cddc41646eaa2a8f6428e": "v3.0.0-testnet-3-audit",
+          "0xd8f04c821159b3a8ff6dbc9cb6cfc6f7a5dbc637": "v3.0.0-testnet-3-audit",
+          "0xd9285aaba32a2b38541de12126d969bd8da90ded": "v3.0.0-testnet-3-audit",
+          "0xd96c766ff2ad76cfbd22de94be9184c9c87a27e1": "v3.0.0-testnet-3-audit",
+          "0xd99fca36b3a2b0a0ef42ec9ee48bbe0ef41880f5": "v3.0.0-testnet-3-audit",
+          "0xdb01e60923b16eb6c228cce65ae216dde8855bdb": "v3.0.0-testnet-3-audit",
+          "0xdc14aa35fab56b0e0dfb607c07b28d3a916253b2": "v3.0.0-testnet-3-audit",
+          "0xe1eab5deb83423cd5eda06f6001539a4a6fce698": "v3.0.0-testnet-3-audit",
+          "0xe33b0306b5fe85e2ba6faa8746442c9f6016edd0": "v3.0.0-testnet-3-audit",
+          "0xe659009bf3d9c7e262546631baca982cc7885c2b": "v3.0.0-testnet-3-audit",
+          "0xeae878c4ee2bfe1f9b3583f30fb2e48c85de3969": "v3.0.0-testnet-3-audit",
+          "0xecb2c07451c654722647da09884bc95aa436fede": "v3.0.0-testnet-3-audit",
+          "0xeec3063e4a6f23ccd993042f6a8ba054f3143288": "v3.0.0-testnet-3-audit",
+          "0xeed9287ee1ba6912a4fe62aafb5d747262ed3644": "v3.0.0-testnet-3-audit",
+          "0xf47bda854e23023cbcb42d5f10595831c1bd4536": "v3.0.0-testnet-3-audit",
+          "0xf7dd9f27ae4b17d1e611cb7dfb407e8ca5d09494": "v3.0.0-testnet-3-audit",
+          "0xfb26b9524021110e0c077028c53f701dee7641c0": "v3.0.0-testnet-3-audit"
+        },
+        "on_latest_release_pct": 100.0
+      },
+      "on_latest_release_pct": 98.5,
+      "upgrades": {
+        "head_block": 87406430,
+        "avg_block_time_seconds": 2.018,
+        "upcoming": [],
+        "source": "params/config_networks.go in XinFinOrg/XDPoSChain (latest release and master)"
+      }
+    }
+  ]
+}

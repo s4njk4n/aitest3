@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>XDC Open Data: events for owner xdcbdb5…b546</title>
+  <subtitle>Status changes, signing gaps and reward problems for the masternodes of 0xbdb54e5caa88dc7f09e3e38026acdbe3723bb546 (xdc form: xdcbdb54e5caa88dc7f09e3e38026acdbe3723bb546). Information only.</subtitle>
+  <link href="https://xdcoutpost.xyz/XDC_Open_Data/v1/events/owners/0xbdb54e5caa88dc7f09e3e38026acdbe3723bb546.xml" rel="self"/>
+  <link href="https://xdcoutpost.xyz/XDC_Open_Data/"/>
+  <id>https://xdcoutpost.xyz/XDC_Open_Data/v1/events/owners/0xbdb54e5caa88dc7f09e3e38026acdbe3723bb546.xml</id>
+  <updated>2027-01-01T22:44:37Z</updated>
+  <author><name>XDC Outpost</name></author>
+  <entry>
+    <title>[info] Owner xdcbdb5…b546 is back to the typical reward</title>
+    <id>urn:xdc-open-data:event:daff3483026b4f6d</id>
+    <updated>2027-01-01T22:44:37Z</updated>
+    <category term="owner_recovered"/>
+    <content type="text">Epoch 123541: 41.776265 XDC.</content>
+  </entry>
+  <entry>
+    <title>[warning] Owner xdcbdb5…b546 earned 90 % of typical</title>
+    <id>urn:xdc-open-data:event:bdd655abf7705f36</id>
+    <updated>2027-01-01T22:44:37Z</updated>
+    <category term="owner_below_typical"/>
+    <content type="text">Epoch 123540: 37.699372 XDC vs 42.049299 expected for 1 node(s); about 0.1 node(s)' worth missing.</content>
+  </entry>
+  <entry>
+    <title>[info] xdcaf3d…024f: STANDBY → MASTERNODE</title>
+    <id>urn:xdc-open-data:event:170d66e5f3f63597</id>
+    <updated>2026-11-18T02:55:38Z</updated>
+    <category term="status_masternode"/>
+    <content type="text">Status changed at the current epoch switch on mainnet.</content>
+  </entry>
+</feed>

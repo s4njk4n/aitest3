@@ -1,0 +1,4757 @@
+{
+  "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/validators.v1.json",
+  "version": "1",
+  "generated_at": "2027-01-02T03:25:45Z",
+  "update_interval_seconds": 3600,
+  "stale_after_seconds": 10800,
+  "source": "XDC Outpost (xdcoutpost.xyz)",
+  "docs": "https://xdcoutpost.xyz/XDC_Open_Data/",
+  "license": "CC-BY-4.0",
+  "network": "apothem",
+  "chain_id": 51,
+  "status_meaning": {
+    "MASTERNODE": "In the masternode set for the current epoch (from the epoch switch block header).",
+    "STANDBY": "A candidate with stake that is not in the current masternode set.",
+    "SLASHED": "Penalised at the current epoch switch (listed in the block header's penalties)."
+  },
+  "governance_note": "The governance object on each candidate comes from the XDC governance dApp API (https://master.apothem.network/api): the last block the node signed, as seen by that site's crawler, the data centre registered there. not_signing_recently means a MASTERNODE has not signed for more than 1800 blocks (about an hour); it is left out when that site's data looks out of date. The governance site numbers epochs by block number, which differs from the XDPoS 2.0 epoch numbers (by consensus round) used everywhere in this feed.",
+  "history_note": "history_7d / history_30d on each candidate count epochs recorded by this feed in the last 7 / 30 UTC days ending on the most recent recorded day: epochs it was an eligible masternode and epochs it was slashed. They fill up as the feed runs, or after a backfill.",
+  "summary": {
+    "block_number": 87406405,
+    "epoch": 97829,
+    "epoch_switch_block": 87405571,
+    "candidates": 299,
+    "by_status": {
+      "MASTERNODE": {
+        "count": 108,
+        "stake_wei": "1080225000000000000000000000",
+        "stake_xdc": 1080225000.0
+      },
+      "STANDBY": {
+        "count": 120,
+        "stake_wei": "1200000000000000000000000000",
+        "stake_xdc": 1200000000.0
+      },
+      "SLASHED": {
+        "count": 71,
+        "stake_wei": "290150001000000000000000000",
+        "stake_xdc": 290150001.0
+      }
+    },
+    "total_stake_wei": "2570375001000000000000000000",
+    "total_stake_xdc": 2570375001.0,
+    "unique_owners": 266,
+    "masternode_owners": 93,
+    "owners_with_several_masternodes": 1,
+    "parameters": {
+      "min_candidate_stake_wei": "10000000000000000000000000",
+      "min_voter_stake_wei": "25000000000000000000000",
+      "max_masternodes": 18,
+      "candidate_withdraw_delay_blocks": 1296000,
+      "voter_withdraw_delay_blocks": 432000,
+      "min_candidate_stake_xdc": 10000000.0,
+      "min_voter_stake_xdc": 25000.0
+    },
+    "governance_api": "https://master.apothem.network/api",
+    "masternodes_not_signing_recently": 0,
+    "status_differs_from_governance": 137,
+    "owner_concentration": {
+      "one_third": 22,
+      "one_half": 40,
+      "note": "Fewest owner addresses that together hold more than 1/3 (or 1/2) of masternode seats. One organisation may use several owner addresses, so real concentration can be higher."
+    }
+  },
+  "top_owners": [
+    {
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "nodes": 31,
+      "masternodes": 16,
+      "stake_wei": "310050000000000000000000000",
+      "stake_xdc": 310050000.0
+    },
+    {
+      "owner": "0x01d072929eda7fd085c2f5cf8bdf813debf78aa3",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x069fc9c406449cc927f054906a37e255574d07f7",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x084b4951f92d7e3794239c2c7b2baee5cde301da",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x08e0c1302b7a0f411bcb25d4d2efe81e5627e2fd",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x09aa3af73ddce3497161ae1994a7fd45eb6f82f5",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x0c209d980ebd78932bd45521b8bf940981db7583",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x10e789def5e2752d4dbab499f74328ada85f1c17",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x1a02067cc77fd58480a6d89f5c409befa5448b44",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x1b9c8effad83fa41311e593de983a41a89be5e5c",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x1d757b01d796a9316d038a65d0547d7aec82f881",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x2c369518143e046adf68ff54e16d087d7f349b5a",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x2e85ee03b3433eb0b7e6ea89b675021cb3dc7460",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x2eb1a86177c1155c309f03ce0c9fef08bf98258d",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x2fd15260f1fb3c42a853226f486ded52ce64601e",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x31f01f3004f597bfdfa7840e221bac6d34b61e6a",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x37737169cf904b487d4ec0d12bce66e547dbab08",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x396ffaf53947ebfd56d9c942331b56307b758589",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x41385d0cf30748a99846fc0fb588303e6345f922",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x4270dfbbaa590f8bcd7820bf394027eeb32e5d36",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x45e23dc7bae1c088be480466eb53337f7909bef2",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x46b3c21ba1ff4852ad6060aae9feb53f77cc4900",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x494699997f0a5167135f6f9305880b5c23c104d6",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    },
+    {
+      "owner": "0x49a6cb61f6ec2f478d1f64a800d90e94e937bbcc",
+      "nodes": 1,
+      "masternodes": 1,
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": "0xa34e91459a95965a812c0585fd5b1d74d77ed013",
+      "owner": "0x4ddff6d16cd303bd12397df30cc45bad825429df",
+      "status": "MASTERNODE",
+      "stake_wei": "10050000000000000000000000",
+      "stake_xdc": 10050000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 50000.0,
+      "other_voters": 1,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xeae878c4ee2bfe1f9b3583f30fb2e48c85de3969",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10050000000000000000000000",
+      "stake_xdc": 10050000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 50000.0,
+      "other_voters": 2,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1a56b4eb82410bf6c9af800b2834a351c5166ccd",
+      "owner": "0xf5217ceebec77fc2b9babd2f298c20b6069a3bdb",
+      "status": "MASTERNODE",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1f65c24cd6d8a7125544fa81cc97fd9ba54f69bd",
+      "owner": "0x4d5b998a0de6440aae58a42df236368227743dd3",
+      "status": "MASTERNODE",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1f9143c47f4e8c602a66206a41eae49518f5eb20",
+      "owner": "0x5fbd60e6458424950a0d8fa18cc3b27c5c6df4ac",
+      "status": "MASTERNODE",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x830d6f8a258e31448438d3ae6895e993a1f534a1",
+      "owner": "0xc7034d655de1d2271cf3f5ae7c61b372db2754ec",
+      "status": "MASTERNODE",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xdf4fdb608608f11b69d7b19ceaf5e065b3274763",
+      "owner": "0xe2328997dd8e156924ba5274446f5792f94b6e07",
+      "status": "MASTERNODE",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x002a22a9b9d97e7e29fda5920dc16d767af1ec88",
+      "owner": "0x58d0449bc0e004425d069e675b68a6071694a8fc",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x05a18817360bab4a2fab4958ab43beea66985828",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x0c1f08aa6b9faf0b506fcaa22b7c18d9b9899155",
+      "owner": "0x023c7598016f8745a63aadac11b52fff32d5eb3b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x0dc32713f06f5dc52e152f0fbdfe01b490ff1642",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x0dec2e92003ef390b4049d0e89b5ec2dd50b3342",
+      "owner": "0xcb86959b00685400e5416fc2e8d6e797474c1575",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x0eb4d381d8c54ec7f1fe975a772174c2fcf082fc",
+      "owner": "0x934bdd6fb291b9571cb22ea0ce8bf1ccf84f1b87",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x0f6c2b7e727bbc08794c2f51d9713745793f4611",
+      "owner": "0x10e789def5e2752d4dbab499f74328ada85f1c17",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x10913198756f00f265805f0c6c5a92faf0a086a3",
+      "owner": "0x069fc9c406449cc927f054906a37e255574d07f7",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1551a4cf018dfd5f29946826bbd82879ef1c7c91",
+      "owner": "0x37737169cf904b487d4ec0d12bce66e547dbab08",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1a1b58d133effb6ba1631da7297d8cd58f65fa73",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1a859af2f83516a257e8ac751830cd60a29214c0",
+      "owner": "0x7096368f4ea28ef8cd0bb82933dbd774fbedcf4e",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1d9d02531540cd9ff3f6fc9cf1a77c1386c19667",
+      "owner": "0x41385d0cf30748a99846fc0fb588303e6345f922",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1ddf83310f7bc9ebc9ec13ff07fa72a5d0c6b70d",
+      "owner": "0x1d757b01d796a9316d038a65d0547d7aec82f881",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x1eb06f579b5dc0cb1b29917ef3f2ba0e3a7b1e1c",
+      "owner": "0xbb7dd3bfc423855c773c80d9cf80b680011fb934",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x200b341eee34aaab68910b740f9429edd65112f5",
+      "owner": "0xc9ce65442defbb2bcb1e4a6633519ffa9b10ce9b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x27ab1f8316103956b8524d845d6e0c0ca4ea9752",
+      "owner": "0xb075b6ae7ea7a0b7fbbc83d3988875e32e3d52ad",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x29ab85cbba0cf5f8de262e962261b260d47d5422",
+      "owner": "0xf50e339fa6f269595481376e0040fa77c66eb9ac",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x29ac90052996b94d4a17b015d5eeafea21fe6928",
+      "owner": "0x4ff954a864e51a15b0b275cd5f5ca41ace85688c",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x2b945ff6fc4a211c98af7a827061a9fadba777a5",
+      "owner": "0x0c209d980ebd78932bd45521b8bf940981db7583",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x2d4448421330d9052ca6d2606e1c4139f1a39ccf",
+      "owner": "0x1b9c8effad83fa41311e593de983a41a89be5e5c",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x30d0b4177dbce851e31a3aff87512a49ef6425ae",
+      "owner": "0x5be8ba97652df4cf103920741a81e8649b1d2898",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x3176fd7a840920d3b2869a46fed4231e4e4d4103",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x32fb028453207699d7c15bb66377bcf9b29fb0fc",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x33fb554db5a905e3faa77c2e88c55cd497a30998",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x359585fa01ee6fe6cec54b058b077706af422e96",
+      "owner": "0x31f01f3004f597bfdfa7840e221bac6d34b61e6a",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x3899bc4aaff3958bef29c63966aed3efa01988b7",
+      "owner": "0x55495a8530762ab56bce2d498e46b93d4aa01701",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x3db09cc668d0e4fa3c67335618c8d677610aecb1",
+      "owner": "0x4270dfbbaa590f8bcd7820bf394027eeb32e5d36",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x3efa4d1d78391cc0929f7d7e01e9eeaaac8f4862",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x40964fcdd7cd130d6938976b06885d1a914480b4",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x4107de7108e37bd2849e1c0926e9e47a0e9aecc5",
+      "owner": "0xc77921eb1ae9eb443fde26a3c74f197f62bc78fd",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x415bbe96849eab7a7a914ac97f13032d7cc70c6a",
+      "owner": "0x68806f83aaaa724e0b867014324b4e880cf84e3f",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x4353e6708296a3f21c8652a4547565f382baff53",
+      "owner": "0x9ed30aef0923fb1d649ec3c8c9e82440f462616b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x47963d7b79447ebca9d340bd40e5ebbd472f133a",
+      "owner": "0x1a02067cc77fd58480a6d89f5c409befa5448b44",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x4a6e08ccebb767792cad583c34ff6e4f9103c930",
+      "owner": "0x4f2d13563c8882d43e49345a8dda654fea94c6f3",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x4a7c23a8cedfa42a828d4887378c921ffeaf739a",
+      "owner": "0x63be61c0955d080cfd3e78fd12c2821dccff48fb",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x5202768c4ddaa3e00b840b59fd807a85dd6924aa",
+      "owner": "0x706c33daee82d0d9ebd4ab4e0102d8b05f168978",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x536483bf8fb819f7768de179aadab33ea3fd6159",
+      "owner": "0x8a4b74af5341926c38871221618b654c7e7347db",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 1,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x59ebbff1abd4c9307b745b23bdd73e4fbffd64e9",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x5ae9b7c0534cd2885f78e71a6909526abf6d9f94",
+      "owner": "0xd032055d72f04f4b1a1b24cb4311e4d3733d834e",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x5df57b8cca482d69d5274e38231dcec7da2781d0",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x5e7c7a2b3dac898a0060708544f4f087f84cafbe",
+      "owner": "0xb6f8d354cbafde9df72e928ef53b2918621dde08",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x69c3179d6c912b51420d752ced7d1bbfababba41",
+      "owner": "0xa639c788d3cd22d5914b1d02d9af45bd9d38e921",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x6fc272ab476844576e8a088d19d9820366e56bc6",
+      "owner": "0xb7609b5a95cae81ca2cbd6eead0fec3606dc58f3",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x70529f14902abeb6b66f427b2e5123197870b0b0",
+      "owner": "0x5d17a6ac0c68b6824b05ef7ad7164718fda9e220",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7769925b1f36ee9af742b46f4f74c21c87fa3a02",
+      "owner": "0xb8427fc3c60bcb3c19bc17dbdb37fc8678ad2f6f",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7935aa34f807431952d9ad486d05e34a1081e4a9",
+      "owner": "0x46b3c21ba1ff4852ad6060aae9feb53f77cc4900",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7a8ef0452bbf25aa10441968cdf80071fcfb688b",
+      "owner": "0x98b314bb3c22d435eede884e4a06e05f8a3256a1",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7cd73b4c37750cc3aaa80168207bf62b80119131",
+      "owner": "0x2c369518143e046adf68ff54e16d087d7f349b5a",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7d9779581e47bd617586bee50a93bf7d46127246",
+      "owner": "0x92d4849f22e9133e6920b7e567595974d34b83dd",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7db3cf548c042eb8a913f41080ab775f05c7e87f",
+      "owner": "0xb241e8a534df242d5f2163bce7526ba1e93803f1",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x7fcfe7175267a440271217f7fb8be16e32561e8e",
+      "owner": "0x8309cb77cdb499ee76f75f8abce68d56c32f600a",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x80cdd2ec1439869a1f5e9e8ccb281fb05f25a215",
+      "owner": "0xf2d071b15334197c2b4dba08a37791d6dabc8694",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x8767e56fe79aff44d1edcfd7dbaed1b1499c7b3d",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x88870d9c50d7ebb3b0bb452ff3e8d21b60da5bc6",
+      "owner": "0x9d2fd896814bf50876409c2b509cb140597eadb7",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x8e19002e28349f1b4e07e6a32c355abbf5e6cf24",
+      "owner": "0xd6783aeec1b5bc28d3b3a60b81ed1269605aa59b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x8ebf815f19ac038245ff81ad5d9ddfe5dc040369",
+      "owner": "0x2fd15260f1fb3c42a853226f486ded52ce64601e",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x8f6dbc6785a3aea38a70379d1af4adbe209b349b",
+      "owner": "0xcd24650c9c19696e2fa1642f91a181acc3970258",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x94a1e02cc29a10059bfa6315e28bcab0ec588c48",
+      "owner": "0xc635807bfa9eee91e6295b1260d9ee25ae1643df",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x95474cf53ce6b5a23bfee34261fdb475f993994a",
+      "owner": "0xdbb97c55d2f79345424f596c61c9bd26408dced5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x954776d6de5d492644f927335924b2e899b18379",
+      "owner": "0x4a8695c97c5472db9a3458f81090009bec343e5b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x9a1dbc86c0fb006926781eaf3fb655005323e832",
+      "owner": "0x49ea6071d1c162e46fbb10746185076c05e756e0",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x9b0e0dcef19291482c355f53e6548ac4f161b2e0",
+      "owner": "0x01d072929eda7fd085c2f5cf8bdf813debf78aa3",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x9e64fc1221b06f1f43411e4134fd523e963dbe62",
+      "owner": "0x494699997f0a5167135f6f9305880b5c23c104d6",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xa4833ca46e31a289828cb0c909a3d3ea5fca671e",
+      "owner": "0x5801268cc9e2008616e9f6ff7563a52e9a479b29",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xa832172da8b5280f64a0d12810f3e56377a2abca",
+      "owner": "0xf6639cc274370a81bc40e573d6a832155288505b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xa84d39c37f2076e0153ac04ba81d8575929ab719",
+      "owner": "0xa803f4d8f8aa16d1852e3b5d8ac3cdbf75965567",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xa9a0a11eeffab363db6fcca003f50419288f58d1",
+      "owner": "0xebe3fba94af5f3cc20522e2d3ea88a8f1d133956",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xad0ea9d0265c60ef4046c9a0f900e0527077c984",
+      "owner": "0x084b4951f92d7e3794239c2c7b2baee5cde301da",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xae7a8190e81e2ba193dcce0d807bbeb51cbfe62a",
+      "owner": "0x2eb1a86177c1155c309f03ce0c9fef08bf98258d",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xaef87067730719cf82fc09fc61d202c6cc9b2d27",
+      "owner": "0x45e23dc7bae1c088be480466eb53337f7909bef2",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb1d6b18ca16dc2b683c8dba295c7288bb54a9ee2",
+      "owner": "0x7adc8c64f59309e0f77de5449d15fba65125c221",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb1f8a4f0388534102f03b185b258a5095b6db800",
+      "owner": "0xa7b3d3129b6bc898bdb1e7acd3712f0b7f25501a",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb3f385f184b546a10c95785e2a6a1fac33b06396",
+      "owner": "0xac396f76261ef6ae4e0be598f188495727211213",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb4cbbf49169181a0abad3b010f4d66a7e1f8027a",
+      "owner": "0x7966d5023e0068111f125e2332417e2ffa6eaac2",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb52012a854a190b4a53b5e5122144ffad4b8a926",
+      "owner": "0xc91766db80be198c820954286e8370665ed6ef64",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb56b3c1366978824b32ed2587deaee4d7c1d61a8",
+      "owner": "0xda843071d39afeafe12e17cdd8a3d6ebdec5e492",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb5f431d98dacb729f690a53ceecc0985846a04b7",
+      "owner": "0xd870ba32be3c25865fe8a071f5417005b34328bd",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb7ae526e99f58e2d2e9e007557a900de12ca0731",
+      "owner": "0x09aa3af73ddce3497161ae1994a7fd45eb6f82f5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb84bf95eaf3f18f4893a1f3057f38fb0544ac2aa",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xb9427630e12056f377c03c735f17169bd06f5756",
+      "owner": "0xc2eb1063700a8cc5689365de82134cac1fa5c499",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xbd5daf5aab4a453cd1ae8046c8a456d79416546e",
+      "owner": "0xdf55e58096a373a84826acad992fe85b7855236a",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xcd13ed39d35ffdcf3c6d982cfd75883517f392fb",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd03da188bb791ef1dfc7638302b51a6a30ee83fc",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd1eaae87818901e392ad1f4c8f6db37218f8a9be",
+      "owner": "0x520a63b20ad45a7fbb2184a1110801f43d9a540f",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd3fb5861ba8d9b7936f953ced7380e6874f6f047",
+      "owner": "0xf2cb023bfdcc50bd7c0542a23224cb613b495353",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd46e9b679b44fcb5134cddc41646eaa2a8f6428e",
+      "owner": "0x8bb3b7812f30760e33e810dd4c06140ed57c613c",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd8f04c821159b3a8ff6dbc9cb6cfc6f7a5dbc637",
+      "owner": "0x396ffaf53947ebfd56d9c942331b56307b758589",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd9285aaba32a2b38541de12126d969bd8da90ded",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd96c766ff2ad76cfbd22de94be9184c9c87a27e1",
+      "owner": "0xb4c83353faae0ac275264554d55544060a4bc15f",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xd99fca36b3a2b0a0ef42ec9ee48bbe0ef41880f5",
+      "owner": "0x49a6cb61f6ec2f478d1f64a800d90e94e937bbcc",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xdb01e60923b16eb6c228cce65ae216dde8855bdb",
+      "owner": "0x2e85ee03b3433eb0b7e6ea89b675021cb3dc7460",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xdc14aa35fab56b0e0dfb607c07b28d3a916253b2",
+      "owner": "0xfe3e2eabbca4d854d35142207002f7751ae0b4ea",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xe1eab5deb83423cd5eda06f6001539a4a6fce698",
+      "owner": "0xc8b68793576990d27535c8125d25a75f311d348d",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xe33b0306b5fe85e2ba6faa8746442c9f6016edd0",
+      "owner": "0x787d2e4b77341fe3e7dce8149eb6f2624c37e56d",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xe659009bf3d9c7e262546631baca982cc7885c2b",
+      "owner": "0xf0599925fac0c7a1426cd0adae286cf622c67333",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xecb2c07451c654722647da09884bc95aa436fede",
+      "owner": "0xa119ffebd7f8e3df9414afe3132a4602ac7f6b8b",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xeec3063e4a6f23ccd993042f6a8ba054f3143288",
+      "owner": "0x91e76f2986c1e8812521576cdc779c40f1a01d52",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xeed9287ee1ba6912a4fe62aafb5d747262ed3644",
+      "owner": "0x08e0c1302b7a0f411bcb25d4d2efe81e5627e2fd",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xf47bda854e23023cbcb42d5f10595831c1bd4536",
+      "owner": "0x72e1fc255e2ee609e28d43bde6bd883435f3d708",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xf7dd9f27ae4b17d1e611cb7dfb407e8ca5d09494",
+      "owner": "0xb1ea4430afe2bfb4d66ec7349e40839ab4058126",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0xfb26b9524021110e0c077028c53f701dee7641c0",
+      "owner": "0xf5ab3c962db6f066fe0e5c4975d7334c3a5efff5",
+      "status": "MASTERNODE",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      },
+      "not_signing_recently": false
+    },
+    {
+      "candidate": "0x06c42473964005f1dfee160144932050736f768f",
+      "owner": "0xff9a9417cfb23fb6d62b289fe619de3ecc064914",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x0bc9f824d29275ccb6e012b8082781237dcd06a2",
+      "owner": "0xad0dabd7e464decf935056ec79fe168ebf82eb84",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x0be8d7a199ccdc04b1a1c4f7d723307b25d20eeb",
+      "owner": "0xf7e9f80fae4fa51fb9e0b970cd3d4d349c92e5fd",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x0c58a7b0bce7e06a36a599a150aca1bb9acc9fa8",
+      "owner": "0xa2854ad083126e13477325bbcf3e1f6f430c3927",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x0e6e9e836dec1793280a898be8022f15a1a3d71d",
+      "owner": "0xb3ba1c283f7dc7bf15c2c965ffaefdbfa490d99b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406380,
+        "blocks_since_last_signed": 25
+      }
+    },
+    {
+      "candidate": "0x0f6b35250007ca9356be94e9d7dbc4df1f5e424a",
+      "owner": "0xc3d552088c0c0aca3a20bb8797a3ac9e46cd0ac9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x1297ca855ebeae915f6ffbc07d6c293c300ee7c0",
+      "owner": "0x270d880138e7098377382f1ecb11be81cd0087ad",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x1d1bc54c13f1a21cc89b3ca82051a585909b35ae",
+      "owner": "0x5cd8bdf2dc55739bc891afa483fc5258e9f9ba70",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x1e556de05d9f570c81ae19880c7ebcbabf63a3c1",
+      "owner": "0x544745dc98d99dafe9783f2e91eca7cf605ad322",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x1f2256694e8a22d426fa0e4ed338685720efd279",
+      "owner": "0xc7b2349f275181f2e69258ee0986ce33b28d28e1",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x219ad4fc274b5c82bca6600f32ebd6063feb6837",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x230ff79374ea54ae32752b1223e575322a1e1b7f",
+      "owner": "0x2cbade6e58772084e700d1070e7a227d0673e936",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x23a0926a0146db813d4921384a06d4ce98d2169a",
+      "owner": "0x2c503021cdc632980dc3d088998ba5c86e4df24d",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x28f0c3fe9c3dc810b0b7ee39dc3f4a0af6cb65e7",
+      "owner": "0x5ed43160f7fecd4040abff0791e5e5a9b0831a13",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x29c82dd046471fc26f71f308750857d44eb0cce5",
+      "owner": "0xa3b3cdd578b5b978317adce27d7e301f1063a208",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x2b6cf8c975d1e88bba3e4d6f5123b18c52f4655a",
+      "owner": "0xb8aa3ffbcdaa6a53bd77daf6e38242e3e653222b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x2cedb2d52622d49afa354253a92614ee0bf7a721",
+      "owner": "0x2148f8a669ad8adc21646c628d388c6fd924b8e2",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x2d0fa4912bd4c65b392075be9a6bf29c43d8c3ee",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x2e35f2583e8f9fc63ace07022d4823e7a71846ab",
+      "owner": "0x332afe89adfe0bafe1f93c1ee9d0c926eda596c9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x2e5b4e4773db4f7fc3b1d8a90e5a3c7ed270a1ec",
+      "owner": "0xca99fce2fd6f9326b58d02a4f66b7bd6a3e8818d",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x34f48c6407d9778ba848c0ae01f36d63a58fa791",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x3586c36b24e75f2cb76a683a5f6d8d68842c0480",
+      "owner": "0x9e13471ded92a7cb53171f17bc14192d40e5dd4d",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x36625699d2976d3935fe2e0112935f6bd73cb46a",
+      "owner": "0xd31c7bfc6e34c1916c4d333210e189417ad3abb4",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x37f4db69543b371c149b78d39738bc1b3655f1da",
+      "owner": "0xc349d1f33ceeaf99e8d8fd11ee5933f051a3e623",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x380d76d838290ba0e8726be7f136e351064bc7fc",
+      "owner": "0x2bb9a160e6e151d8abf4af52f0e8f32c715a9a11",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x3efccb1085a465695ef1dcc5e1afca94323bc39c",
+      "owner": "0x7ca949c4d5c9bc93f4f05dd7da8c9b3518b9dbef",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x45afe257f28f70333d91b2978d7d4d0013d04c48",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x45bac7d92987cf8899452ff7487584e0e20f679c",
+      "owner": "0x50b3551836e27d73af3a1b1d058d8fa4383df9e5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x4632e5506d148e84b7c97469fc6f30a0fa3873ec",
+      "owner": "0x39df4d33a1849ab4247a230a6e860f0515bb6406",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x4786a1498e481da62f621fe518a01ee484d062d8",
+      "owner": "0x26ac62f93b173ebf586a9b266cd32031530e6bcc",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x489229f15b429632a23dd66909855edf579ae6d8",
+      "owner": "0xfbadc9771444553eaefcc5db4be0dac01c930730",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x490b5d4c73b2ed7f6cd2778b5bab1423d271989b",
+      "owner": "0x4621a9bb2c11ba29a24d63ad7772b3f6ecf6dc10",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x4a82a26b466e7a4c493658bab4696407c6c0bd6b",
+      "owner": "0x076b449e6d299667e787275b60d99a5f9ca0f61c",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x4b9355b79e390c28184c8c80d0fc8b6d78278f2d",
+      "owner": "0x99a81102feb26145f78debad024c649f7a55f827",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x4f987ba2a6b04f7a489e676e4cb0bfa31b68b558",
+      "owner": "0x7cff1e50d0b26e286687695547bb668b14accf9c",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5394f863fd950734f3cca2c24b3d891cf88382c0",
+      "owner": "0x4e27b506048db828dd7796898c2db8e924b60de7",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x541ef5bd13b5f7890978fa3246e054b6e273073f",
+      "owner": "0x045bcfbdef9da147b043d9209af7244047f7f978",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x56496d265f0780c662eda1d6fd04cfba6c6c1079",
+      "owner": "0x42740f64bb28908c9e33faa39062ad2a50760b22",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x56d2b8f3cf99b3f66bbfcc5c04b28e5e5971871e",
+      "owner": "0x8d93f39f50091dea5a22235cea1b7569cac00056",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x59a74d2eba8366a576a3331a391033521c86e5f0",
+      "owner": "0x75978b0b1efd9e570567dc9a7f7803f8be631dc2",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5b2a8c945cf13c2496cf176e5d303ca4ba636e1c",
+      "owner": "0x819286411b65fd229e73245af45fbc8b44ad9a21",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5b71b764059e39f5b93ad07ced36476cc95966f4",
+      "owner": "0x645cd78e8a71ae40194d2c3b7b7912744e24335e",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5bc0746c5212a858ada811db6cc0d7749920abe7",
+      "owner": "0x813b2dfd791055aaafefabc8315dc67978161a6a",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5dbe95bf7f55caa5d07b4834fde8b31ff1996625",
+      "owner": "0xc86d52adcf89c0944c59c3295d0a928fbbafa240",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x5e3bd6d2c41c436dbdebc9e0a414ab0342cf5398",
+      "owner": "0x74c946f49969beac5cf94f5af953482c7d8b2af2",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x5f14ef16311bc28775c7ce8505eeca7a5003ddd0",
+      "owner": "0x02a5b14fe91034953ee4b00dbcbe4d29de0b296b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x6150f8d147b7c63049ffaf5bc891fb073971e312",
+      "owner": "0xa102beffb6bfce0127375c96be0973e44d9fa420",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x62194e81e3fb1fcbc3a881def5f5664c1a039879",
+      "owner": "0xc899579587cf4fdb9dc890bf41af6935a64a899b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x684e04b16be50719026c8524a3e7615c574696aa",
+      "owner": "0xfff10a6606b61b22096c8a8b67576a90167a19a5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x6c99354618b9c2836f94ddb01f494c58baab0612",
+      "owner": "0x889275546123a225a7c96fa01b1d601fa7ccfd30",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x6d7eb76e527c847642aba7ea1c7ac856e2d527cb",
+      "owner": "0xf9b83ca2b00d0f6b5ad2f792bc1f82a80506c6d9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x702e6d6c93a3829883f97bd0ffdeafaa33903ded",
+      "owner": "0x7c7df8f0a602b10bdf0e4624ccd01acd89674bff",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x70e0038d2ec66c5737f2561efcb60c10588cc7af",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x725b73ae791ca1eb1b0dd24e586d1b5db04c56db",
+      "owner": "0xdbb0a2bab761585a3e8636831303dcd508148530",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x7a560185d5bb63e5a6008a3d47cb07b09889f845",
+      "owner": "0xaff0b40cb92fef6b6e6ddab4b67a402aa567d2eb",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x7afb39880a3fb1c943b6eddc6899bee12ce026d8",
+      "owner": "0xdfbedd0f7ae3dc4a68ebd8d935df4530264049f9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x7d4953d9a2b055467dac460726842f30d6598c0e",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x7eaadc9fb8d6c5eeddc3d82b475b31347a672bf9",
+      "owner": "0x3c0c7abebe76b0d668ba6a76eb44a772a0702944",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x81ac7b84abc4ee6e8e021963b113ee8cd2a7732d",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x82fd6ff35f5de4a622abacf427899db9bc14d2c0",
+      "owner": "0xcde5df8e6ccd47e95f6a952c51a70ba9cb5eeaa9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x85e7614e5da94087e82fd5ce4430ec487fa25330",
+      "owner": "0x00666a678fda83688259b7cb7b1389b82e90252e",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x882f9385d81dd8ec17bd5fbf0852559ce8fb8853",
+      "owner": "0x83ee07a582df2bc3a6e740ea41ac6b1bdf40ccb8",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x8960d022ac68a183238b48df904da64efa3ffd69",
+      "owner": "0xbdde170e8567b28d681eae1faf049cabd3336e03",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x8d9532faf1690dd03b4822b6953052fe597231a6",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x8edd51c004fbb2935ddd751aa6c11046e49233eb",
+      "owner": "0xfa324690b66def682f8277137bd054e334f89dc2",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x90c87c9ff588e9268a1c7c79a5986886e98c2f04",
+      "owner": "0x38b20a2594939531373efcd2e6aa54d03fc534be",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x9183bd00b40bbbb4cdb1007aa8292755d9be4ea9",
+      "owner": "0x43ac6004640c457cda20575b827adb8a9f356ba9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x934f3a61a09581ba493d770472f714fe98499385",
+      "owner": "0x668b9055cc0d166cd8fb49f48e373440e7638860",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x93da5c1ae532a8f91045d97813ee8a005470b332",
+      "owner": "0x0ac494fcf3e41edb1851c74d41366c110c2ea4d2",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x93e125c5ad9285bb645ae163ae21f814c8487ef6",
+      "owner": "0xf8c63225f3521e5a4946b57900116df29a518d2a",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x93eea33bc34371ad5fe0e5741199bf8e038ad19b",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x93f8fe066ab281efa3559b7f6c8ad992e90373c7",
+      "owner": "0xea405d5f55ffa989eecf150239fa21a0723690da",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x93f9ab4dc54d37bd49ce4e5c11d349e1895659be",
+      "owner": "0x3cd6d10b3efb507ffc96898a26c2aa7c15363779",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x9594884daf2acde67e89095702459b06dd60c302",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x977b24d5ff77a4dddb93a2c0f96c96547b3dde0f",
+      "owner": "0x86daa012decfff2abb7552d5a5629c8deee4c891",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x9c01822aea01eb3a2c07c3c15db1c7e5a0f16a15",
+      "owner": "0x5c652c346f06cfdce9f04d2d7d692e022ed39047",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0x9c5b33fc32cf8126be3436c3a59db6067b4a577f",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xa0bdc275bdea27510fd116558f4f795b9d2f4374",
+      "owner": "0xc7bee1a4832f6250ccd4c25c113814c06deb5e65",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xa2c0b9d42513608723cfc526e19683d5c3e563ca",
+      "owner": "0x5023e347f3e8aa4955bdc4eb06d3df327ddf243e",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xa680e946edc4a22ccc8f3d7b13fd9f5d4028ae1c",
+      "owner": "0xc174a3cc9174f704cb54b911ee31fe5b47528a39",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xa6c710d544bdc2e91ae3464d25731c5b683c54e6",
+      "owner": "0xa6b1f88513c42a4e54e458b905239e766855bb7b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xa6cb2af7e61662f8628aa057166848d6dc304aac",
+      "owner": "0xf7af5f1659ddf52ba1f461fe4460a8e87bb37059",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xab5a5ec784e6d5f2646879d617a903bb321d4a7f",
+      "owner": "0x57382f12b2163e1f91319c8d446d5827f3955ca7",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xaeab361123d43cfb341e1ed4ff9da2cda1919bcf",
+      "owner": "0x84986ed7e0bca46d7a6a8e1725196f86cbfe77a3",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xb132e5c97eb400cb12eeaf6c3e34653ac0f5a2bf",
+      "owner": "0x809eb7c21a711d74066b26ff4f212d91263a1ef3",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xb916f9c181638e97ec734f9622f17aaeb7b8e8ef",
+      "owner": "0x21b15ac72b761468371aa9fdf806cb291f669f37",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xba4b9584c84bc419ba9c67b7600ca9e9ab89e0eb",
+      "owner": "0x68e20e592a7528fbbae073ea7ed7ccfb0b849524",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xbdb17fe37b052c333b66732f1c846112b2ba3594",
+      "owner": "0xc1a75f69f56718e94558f375fb897370e617f48a",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xc593f04d16a24da1c6d9d90a887c7ef0221ccefd",
+      "owner": "0x2f45fe5f67c8129195c7e4156a5f72d8fcefb0ed",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xc88a8b47ea55c9b28b7ee98a992b0ae1713c32e7",
+      "owner": "0x490056326fbc6e1b47922efb50aa3a6b52d3d77d",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xcaa88d2ee6330f71017cc2ac2824f5c501ea3176",
+      "owner": "0xc92906d8b94cd1793e6e10b51421423922c5d27e",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xcbb14917db346be7243d714ad125780b72c9e470",
+      "owner": "0xb96051958a5b16252cab5440bda943a35bbda6da",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xd20fd3a40ac481a62a108292b8867faa965d6e38",
+      "owner": "0xd35e3fa0bd053a8de8f7f1d2c06aafa778e74996",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xd31bf5b7797440d40bcbc775705858b89ec30130",
+      "owner": "0x41a089183c3ce54845d9db6828b7e8adb681c936",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xd4beaafd4e0784874213c0b7caca46ca1ec6e6b7",
+      "owner": "0x5adb6aeebde19fc7400ef5cbc257bb7d447174b0",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xd4bf8f15de3218f401530403a865843596eab2c8",
+      "owner": "0xab9a28b35d05990e7554496b7c3559a4ea7e3774",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xdc2e8cd8c307130da481e2c47e14f4514f9b265a",
+      "owner": "0x144d0d50ab08898cfb4d644a4db233fadf2b990e",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xdf5a226690fc5a6d4a307eb97ad5246bb428c7c2",
+      "owner": "0xc5e0588895900d63ad5c552ffd22ef99221a85bf",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xdfdea182ed9da5353ecf0304bcb6730464674a78",
+      "owner": "0x46bef4bd10da50aea936fc044a5ab5e957c0892a",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xe5b8ba19c612de2a71dc2c9b02714d9266e37182",
+      "owner": "0x6338fcb6e0e1b9d5f999b91d068accb25f4f7a88",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xe71bf07a2f502bd7dd8a92a10e13b441ee72b908",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xe8501f428d7ecc974506ffc436fcceec926ede93",
+      "owner": "0xec1e71fc4eef4d47c7a27f74fe5338af08017e30",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xe899ec7529fee507fa8584a5c9bb55a51b202ed5",
+      "owner": "0x9afabf506ae244b1c03eac191e70ba704e3b99b7",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xeb5ffe1e678fbb428117a1d18e9f7719e73cc683",
+      "owner": "0xa63442ac2be8abd20796a4de2147523ab48b6e44",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xebaaecc0d4c9cb79cf0ece78b1da00e668b190f6",
+      "owner": "0x6fe4457b7225c5c9c106be8b685d5ab870be84f6",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xec3e3edaa7f52077fda7b02f1395f90c3a07558b",
+      "owner": "0xc8d337a573e785beb2ebcdd44e2559afada0feb3",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xed09594d602bb2c747f26df803942f7c523c73e5",
+      "owner": "0xe78754b3f3040bd8ddb447b1d11ac67bc58f3c54",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xed29b1b855862c631ee00059a099cf7f6c2e54b0",
+      "owner": "0x11f0722b07f29e1e4f4095acc1791da3fab4fb02",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf035b13a41d60aa21236fecd9ffae7ec489d30a0",
+      "owner": "0xe79c90ae6a2f9b82c79a5af455b254f02ffabb30",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xf03a94258cc0cf5ece9cc1c1b193dac4fc8805be",
+      "owner": "0x428a08fed9f2ca7b40c78a0411c3ce5d1a81550f",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf13847dedfe8e84661c74249699e71cf6c1679b5",
+      "owner": "0x7017d4d38d9e833d73ab80d8ed68cc825352e3d9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf1b91aacb052a777dceb615d0ab52d7902bf701c",
+      "owner": "0x589381db1eaadfad6c9550f71a56414629c17dd8",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf31268d8fa1b23c6c6569148858659242e56c40d",
+      "owner": "0x5720f1342e4d03545c69a14624c32cff87b39d83",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf350c025d09a9573c3acac9bbfeb6ad7fbb83f29",
+      "owner": "0x1df8e5f7918d5a76f923cae35a0b1448c0314dfa",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf3d1a287a2dfa59db0726bcf184ff619fef8a275",
+      "owner": "0xbd23f756733e85c4e925968db8cfac14075860c5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf51e524da1f4aaa5a43c6f959c8ad36309353823",
+      "owner": "0x702cda3ab5119df8a54f784784c99a6d4ccbadf9",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf589902687bcfda1e6b00fbaa06138cae7ccbafb",
+      "owner": "0xa99b1b7dc9ae3b9fe59c1c95e78bcc58fcc497cb",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xf75c1b2d102c4033624396f35e9bfd2b3897999b",
+      "owner": "0xec9b46c33e539321563d43c91ac5f1831dae8b0b",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xff2bdd428f765cc5592eec019cb7ffff886e41c0",
+      "owner": "0x5417acc5fe0693b5e73565f5ea6647eb176e7258",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406410,
+        "blocks_since_last_signed": 0
+      }
+    },
+    {
+      "candidate": "0xfffee9d20a8b70145711433f5d53fc35ad753c42",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "STANDBY",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0x0a39d350e55344a01814212fa941823734609b69",
+      "owner": "0x23a8cdbc485e134b9b28970cbef9973ca6b45746",
+      "status": "SLASHED",
+      "stake_wei": "10025001000000000000000000",
+      "stake_xdc": 10025001.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 25001.0,
+      "other_voters": 2,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87064995,
+        "blocks_since_last_signed": 341410
+      }
+    },
+    {
+      "candidate": "0x1e870937601fc462513e1b8708b21ceb08f8ec47",
+      "owner": "0x61569991412f7bed482aa59e1b7c1ae6e2c82be1",
+      "status": "SLASHED",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87280785,
+        "blocks_since_last_signed": 125620
+      }
+    },
+    {
+      "candidate": "0x610279c76cbf6ac02e3410a3b1a588ad14c43724",
+      "owner": "0xd77f76e5dbbeb4f6d404e14e4e26c6852f3218c4",
+      "status": "SLASHED",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87280785,
+        "blocks_since_last_signed": 125620
+      }
+    },
+    {
+      "candidate": "0x68a20b568d8058d1498f5308719d1a139c4c7f5a",
+      "owner": "0xffd83c1ca48a321309e5c03dc1cfdf19b290c542",
+      "status": "SLASHED",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10025000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87280785,
+        "blocks_since_last_signed": 125620
+      }
+    },
+    {
+      "candidate": "0x790a0894385bdf9c52b18823f5a3aed130c1d7ba",
+      "owner": "0x554d5a15437d50855ed34dc6df8a733e70d1a561",
+      "status": "SLASHED",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 25000.0,
+      "other_voters": 1,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xdceef074b853650923a3669f24e454357613460f",
+      "owner": "0x6c92fc052b3baad7d6654c7b8daaf5b04d353fe2",
+      "status": "SLASHED",
+      "stake_wei": "10025000000000000000000000",
+      "stake_xdc": 10025000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 25000.0,
+      "other_voters": 1,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 86910735,
+        "blocks_since_last_signed": 495670
+      }
+    },
+    {
+      "candidate": "0x0a5e46292d851a87082764d2b47b9a4dd5378e01",
+      "owner": "0xcc16db8162c4984e1a9880bbc8f3ac0dc7a44213",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x0cfe1a1533737d303ebdddaeccb658003b21c49c",
+      "owner": "0x0c71990d5be647b86fb414fb6fb02d76ce3a1cf6",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x11c3637d2848ebdc190d56d8b81348c21446e866",
+      "owner": "0x5eca17cd31964f436c420a2092dc1c3bfc4b15dd",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87280785,
+        "blocks_since_last_signed": 125620
+      }
+    },
+    {
+      "candidate": "0x11e75cff00b1e9e9a7c8b3d069e908713ed3e049",
+      "owner": "0x58a70ac0813c562b2a215939e862397ba3f22e5a",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x20ae82dc469de249c6814af6c71f5617621fe92d",
+      "owner": "0x77996b6ba668760cc98ce804471e3094f75103b4",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x3692cdb0e2c189925d7870a598742e58f735e77b",
+      "owner": "0x3741b46b8415450c1123f35d912462b884793a1d",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x42e490e0c04f1be8c8cb9b76f630bf97f662169d",
+      "owner": "0x9045a4c551b182995a4b4d959ca2dfb9d8877efa",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x46a0fb84b8ad8e7b743308a2d11df7fb3d2aaf45",
+      "owner": "0x8a4a4928d34a06d8695e3d26d6868d77e91c1cc6",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87064995,
+        "blocks_since_last_signed": 341410
+      }
+    },
+    {
+      "candidate": "0x6e5eaec7b42ab6da3e12736e81d87fe59a7d858b",
+      "owner": "0x41af2904b3be29522cec113011733e7281fa4d4e",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x8ebe9b0ce09105714e6a006d751faf45c435570b",
+      "owner": "0x58a70ac0813c562b2a215939e862397ba3f22e5a",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x98aef2ef032a0d09e1d62bff15d353d4e7faa810",
+      "owner": "0x05a9546b006da784a575321a6acee41c319f89ba",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xa7ff00b8a29540c7312b31550554f977d8cf27fc",
+      "owner": "0xf7da21281806e16cdbdcc78ee5f6e64c887d89e2",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xb5e5acab644dcbdf64103af723be8d62ccec76f4",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xc382c2aaf08775b317a7ed3fcdbc5e220e786089",
+      "owner": "0xf70745f5037e672d6e01095ce19f781eb6a677e5",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xce04ae211d19b8138c7783964aaa1f7addd22275",
+      "owner": "0x057df708bbbeaa6be743d1621df2e54f844605f4",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xd6f1314f450b0a391b99a8aad8e6f2be2482aa68",
+      "owner": "0xa65010026b83368ca05df6e8b467985d6de3eac5",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 87406395,
+        "blocks_since_last_signed": 10
+      }
+    },
+    {
+      "candidate": "0xda133da5981bf90e51c35e9dfe5b9f604d65ce47",
+      "owner": "0x2440463f9203c370f39057151e231154f32fe85e",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xe60986d35497291dde76c066df27d56f153cbf06",
+      "owner": "0x2440463f9203c370f39057151e231154f32fe85e",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xe65f06590ee4ed6d814309e5fa014b642b9272bd",
+      "owner": "0x2440463f9203c370f39057151e231154f32fe85e",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 2,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xebb849cfe83c46c68ba4c2d6f07a16bca991ea79",
+      "owner": "0xada9df79c4de112bdd03df2cf44387c84fec2d35",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xeed53a10e7a7d87f080324d17517818e21ebdadd",
+      "owner": "0x240dfde3779c8ca7ae19607c23b6588abbe1c9d6",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": 86086545,
+        "blocks_since_last_signed": 1319860
+      }
+    },
+    {
+      "candidate": "0xf9e26e35939a6e5e9ca4ed811ea5e1e8f6e3ac82",
+      "owner": "0x1f9a713e734a9ccb06b2df1878159855de596f53",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0xfcdcd51159092e923a3011f626f99228923830f1",
+      "owner": "0xce9b7dcb93b5c1b671c34db7d821ada3fc90323d",
+      "status": "SLASHED",
+      "stake_wei": "10000000000000000000000000",
+      "stake_xdc": 10000000.0,
+      "owner_stake_xdc": 10000000.0,
+      "votes_xdc": 0.0,
+      "other_voters": 0,
+      "governance": {
+        "name": null,
+        "status": "STANDBY",
+        "last_signed_block": null,
+        "blocks_since_last_signed": null
+      }
+    },
+    {
+      "candidate": "0x023edb007485a5a89ed9c3ab13bd86887ee6ddce",
+      "owner": "0x023edb007485a5a89ed9c3ab13bd86887ee6ddce",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x0b103f0301b252d5d52820b97f182c687e690229",
+      "owner": "0x0b103f0301b252d5d52820b97f182c687e690229",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x13ba926268cc5337a0261c8cce386aa28fb6ce5f",
+      "owner": "0x13ba926268cc5337a0261c8cce386aa28fb6ce5f",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x1e0d7d1ad8dd39b998dc057c122d8aa4af953aec",
+      "owner": "0x1e0d7d1ad8dd39b998dc057c122d8aa4af953aec",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x23c4d87d9bfb4c5a039ee766220ea5bc984ba391",
+      "owner": "0x23c4d87d9bfb4c5a039ee766220ea5bc984ba391",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x24c987e14cce7c738389ad3af8463ea5a7598f22",
+      "owner": "0x24c987e14cce7c738389ad3af8463ea5a7598f22",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x29aa7a2b4b29a017cc8db03cfcbe70d6e94710ca",
+      "owner": "0x29aa7a2b4b29a017cc8db03cfcbe70d6e94710ca",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x3fb60b210b33236f96d4e468c263594059dd9ae0",
+      "owner": "0x3fb60b210b33236f96d4e468c263594059dd9ae0",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x4999acc237a3956403996aaa03243e8a964dd204",
+      "owner": "0x4999acc237a3956403996aaa03243e8a964dd204",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x5ab96ba921988c26c7f0fc73089230e0d0a4bddd",
+      "owner": "0x5ab96ba921988c26c7f0fc73089230e0d0a4bddd",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x5d5b1dbf6ec2a8b04b514b57f6ec9579515f2a97",
+      "owner": "0x5d5b1dbf6ec2a8b04b514b57f6ec9579515f2a97",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x5dc6516c0366d3b525da7fc6c9aa393d8491eeee",
+      "owner": "0x5dc6516c0366d3b525da7fc6c9aa393d8491eeee",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x62e81fa21ef2436885d3241f95bd0c1a5391763f",
+      "owner": "0x62e81fa21ef2436885d3241f95bd0c1a5391763f",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x6b08cb67788cafb2414c94f1c2b730aa9b712c35",
+      "owner": "0x6b08cb67788cafb2414c94f1c2b730aa9b712c35",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x6e2b1be2119be7b2f2dc85723f518c3fab723195",
+      "owner": "0x6e2b1be2119be7b2f2dc85723f518c3fab723195",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x80fb975323032fb5fd6c7cff25eeeb37e22cba92",
+      "owner": "0x80fb975323032fb5fd6c7cff25eeeb37e22cba92",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0x9012c29bf1cd9bae2d1edc54ed22ae4d4aaf0b4f",
+      "owner": "0x9012c29bf1cd9bae2d1edc54ed22ae4d4aaf0b4f",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa135410f6255fe08b228754eb7993e0e366047bb",
+      "owner": "0xa135410f6255fe08b228754eb7993e0e366047bb",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa13c04c038c345eec26cf5e7fda32bf98626a25f",
+      "owner": "0xa13c04c038c345eec26cf5e7fda32bf98626a25f",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa54e466b09d6c6bdfc0aff0607a353b882b858a8",
+      "owner": "0xa54e466b09d6c6bdfc0aff0607a353b882b858a8",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa602ca664bb6f0386d0466bb25b39b0355d825e8",
+      "owner": "0xa602ca664bb6f0386d0466bb25b39b0355d825e8",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa92d2342056db3a724fddd8878e1c4478850a860",
+      "owner": "0xa92d2342056db3a724fddd8878e1c4478850a860",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa934f56195fd9f695392d3f5a0c34f78d9935d2c",
+      "owner": "0xa934f56195fd9f695392d3f5a0c34f78d9935d2c",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xa9d1c38f1a2839f5897c02aede1bd6e18410b4d8",
+      "owner": "0xa9d1c38f1a2839f5897c02aede1bd6e18410b4d8",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xb9b32889bb5c7a894956b9289aafb397f53cf1ee",
+      "owner": "0xb9b32889bb5c7a894956b9289aafb397f53cf1ee",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xbcc33d4c415177582f054f01a6dc98dd35eaf761",
+      "owner": "0xbcc33d4c415177582f054f01a6dc98dd35eaf761",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xbfa5e5759694cf183f47a4b8085e6f6813bc04b1",
+      "owner": "0xbfa5e5759694cf183f47a4b8085e6f6813bc04b1",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xc347255944382d731cfe1170c958bb5ed4e2cc13",
+      "owner": "0xc347255944382d731cfe1170c958bb5ed4e2cc13",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xc40cfdc03ac5d63ea0782eda35c43a6b35b8ebb2",
+      "owner": "0xc40cfdc03ac5d63ea0782eda35c43a6b35b8ebb2",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xc96376197ac9a03cb1a22dd954765c9cb544d60b",
+      "owner": "0xc96376197ac9a03cb1a22dd954765c9cb544d60b",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xd569cee8e9161811e7b755e6086c6e3ecb9071d9",
+      "owner": "0xd569cee8e9161811e7b755e6086c6e3ecb9071d9",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xd77107fe94d47ade9732c2b2ad11e35a27a262af",
+      "owner": "0xd77107fe94d47ade9732c2b2ad11e35a27a262af",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xd9fae85fb2a8f6c3fa024e27e17456580a647a8e",
+      "owner": "0xd9fae85fb2a8f6c3fa024e27e17456580a647a8e",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xdee10444615cc78b14566770466e08dc2169c4f5",
+      "owner": "0xdee10444615cc78b14566770466e08dc2169c4f5",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xdfe061906f8e4aa0084012c27f69ac618721a730",
+      "owner": "0xdfe061906f8e4aa0084012c27f69ac618721a730",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xe7bcd8f65fcdb7d89ce4134dc908f6cec6e20288",
+      "owner": "0xe7bcd8f65fcdb7d89ce4134dc908f6cec6e20288",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xed6ca3c65cc50c89b4a1b83405dfcdf4f9e93708",
+      "owner": "0xed6ca3c65cc50c89b4a1b83405dfcdf4f9e93708",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xed771316149bfaf0a3fae7e3bf38d41ad28e9098",
+      "owner": "0xed771316149bfaf0a3fae7e3bf38d41ad28e9098",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xef615f5b77af3dcabc9eaeddeb46a00915bf7ccb",
+      "owner": "0xef615f5b77af3dcabc9eaeddeb46a00915bf7ccb",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xf05ca52a04f987b6693543b55cdd0086b539aadd",
+      "owner": "0xf05ca52a04f987b6693543b55cdd0086b539aadd",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xf19a689a2c73433bf9536cb18f75bfa3aacf05f7",
+      "owner": "0xf19a689a2c73433bf9536cb18f75bfa3aacf05f7",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    },
+    {
+      "candidate": "0xfc388f5cc3916a7d9bedd3d20956c26226574bd6",
+      "owner": "0xfc388f5cc3916a7d9bedd3d20956c26226574bd6",
+      "status": "SLASHED",
+      "stake_wei": "0",
+      "stake_xdc": 0.0
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://xdcoutpost.xyz/XDC_Open_Data/v1/schemas/build-status.v1.json",
+  "last_build_at": "2027-01-02T03:24:14Z",
+  "steps": {
+    "epoch_rewards": {
+      "ok": true,
+      "result": "Processed epochs 123546..123551; chain is at epoch 123665",
+      "notes": []
+    },
+    "validators": {
+      "ok": true,
+      "result": "Updated (376 candidates, 124 owners, with governance data)",
+      "notes": [
+        "Governance site's last-signed data looks stale (most masternodes would be flagged); not_signing_recently left out this run"
+      ]
+    },
+    "validators_apothem": {
+      "ok": true,
+      "result": "Updated (299 candidates, 266 owners, with governance data)",
+      "notes": []
+    },
+    "yield": {
+      "ok": true,
+      "result": "Updated (1537.549 XDC/day per typical node over 14.36 days)",
+      "notes": []
+    },
+    "clients": {
+      "ok": true,
+      "result": "Updated (mainnet: 472 nodes reporting, 0 upcoming upgrade(s))",
+      "notes": [
+        "Network config at v2.7.1 unavailable: HTTP Error 404: Not Found",
+        "mainnet stats https://stats1.xinfin.network: HTTP Error 404: Not Found",
+        "mainnet stats https://stats.xinfin.network: <urlopen error timed out>"
+      ]
+    },
+    "ecosystem": {
+      "ok": false,
+      "error": "HTTP Error 526: <none>",
+      "notes": []
+    },
+    "archive": {
+      "ok": true,
+      "result": "Skipped: set worker_url in config.json",
+      "notes": []
+    },
+    "events": {
+      "ok": true,
+      "result": "4 new event(s), 0 owner feed(s) updated",
+      "notes": []
+    },
+    "catalog": {
+      "ok": true,
+      "result": "No change (live datasets hidden until worker_url is set)",
+      "notes": []
+    }
+  },
+  "ok": false
+}
